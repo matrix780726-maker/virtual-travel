@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#122525"><meta name="color-scheme" content="light dark">
+<title>시간을 걷는 여행자 · 남해에서 토스카나까지</title>
+<style>
+:root{--ink:#152d2c;--muted:#526563;--paper:#f6f3e9;--cream:#fffbef;--gold:#f1cd91;--serif:Batang,'바탕',Georgia,'Noto Serif KR','AppleMyungjo',serif;--g:clamp(22px,6vw,134px);--keyline:#bac2b8}
+*{box-sizing:border-box}body,h1,h2,h3,p,figure{margin:0}body{background:var(--paper);color:var(--ink);font:16px/1.69 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:anywhere}button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent;font:inherit;color:inherit;cursor:pointer}button{background:none;border:0;padding:0}a{text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #fbaf37;outline-offset:5px}svg{flex:none;height:1.25em;width:1.25em;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}*[hidden]{display:none!important}img{display:block;object-fit:cover;width:100%;height:100%}
+.serif,h1,h2,h3,.mark,.selection strong,.label,.idx,.angle strong,.end strong{font-family:var(--serif)}
+.top{position:relative;isolation:isolate;background:#132628;color:var(--cream);min-height:min(920px,max(630px,88svh));display:flex;flex-direction:column;justify-content:space-between}
+.back,.veil{position:absolute;inset:0;z-index:-1}.back{overflow:hidden}.back img{position:absolute;inset:0;object-position:61% center}.back img[data-scene="1"]{object-position:70% center}.veil{z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(8,23,26,.8),transparent 28%,transparent 46%,rgba(7,20,21,.83) 88%,#102425),linear-gradient(90deg,#091f24e0,rgba(9,24,25,.54) 38%,transparent 74%)}
+header,.nav,.row,.mark,.start,.watch,.selection>button,.label,.headline,.strip,.modalhead,.end,.records{display:flex;align-items:center}header,.headline,.end,.modalhead{justify-content:space-between;gap:20px}header{margin:0 var(--g);padding:clamp(20px,3.35vh,38px) 0;border-bottom:1px solid #f4f3e645}.mark{gap:12px;font-size:clamp(17px,1.48vw,23px);font-weight:bold;letter-spacing:-.07em}.mark svg{width:44px;height:44px;color:var(--gold);stroke-width:1.55}.nav{gap:32px;font-size:14px;font-weight:700}.nav a{padding:8px 0}.nav a:hover{color:var(--gold)}.label{font-size:13px;letter-spacing:.18em;color:var(--gold);font-weight:bold;gap:14px}.label:before{content:'';width:38px;height:1px;background:currentColor}
+.intro{margin:0 var(--g);padding:clamp(70px,11svh,138px) 0 clamp(52px,8svh,105px);text-shadow:0 2px 14px #08181a69}.intro h1{font-size:clamp(54px,6.13vw,108px);letter-spacing:-.082em;margin:.27em 0 .24em;line-height:1.19}.intro p{font-size:clamp(16px,1.23vw,22px);line-height:1.74;text-wrap:pretty;max-width:32em;color:#fffdf4;letter-spacing:-.024em}.row{gap:26px;margin-top:clamp(23px,3.8svh,44px);flex-wrap:wrap}.start,.watch{justify-content:center;gap:13px;font-weight:bold;font-size:16px;min-height:54px}.start{background:var(--cream);color:var(--ink);border-radius:4px;padding:0 24px;text-shadow:none}.start svg{margin-left:12px}.start:hover{background:#f4d6a1}.watch:hover{color:var(--gold)}.watch svg,.play{width:36px;height:36px;stroke-width:1.12}.watch small{opacity:.8;font-size:13px;font-weight:400;font-variant-numeric:tabular-nums;margin-left:-6px}
+.selection{display:grid;grid-template-columns:repeat(3,1fr);margin:0 var(--g)}.selection>button{position:relative;min-width:0;border-top:1px solid #dce4dd66;text-align:left;gap:clamp(12px,1.5vw,28px);padding:clamp(16px,3.2svh,35px) 12px clamp(20px,4svh,42px) 0}.selection button[aria-pressed=true]:before{content:'';position:absolute;top:-2px;height:3px;background:var(--gold);left:0;right:0}
+.selection button[aria-pressed=true] .idx,.selection button:hover strong{color:var(--gold)}.selection .thumb{width:clamp(84px,8vw,142px);height:clamp(57px,5vw,94px);border-radius:3px;overflow:hidden;flex-shrink:0}.selection img{object-position:65% 53%}
+.idx{color:#c2d3d1;font-size:17px;font-style:italic}.selection strong{display:block;font-size:clamp(18px,1.57vw,31px);letter-spacing:-.062em;line-height:1.35}.selection small{font-size:13px;line-height:1.4;color:#c1d2d0;display:block;margin-top:6px}.body{margin:0 var(--g);max-width:1780px}.headline{margin-top:clamp(54px,6vw,112px);margin-bottom:26px;align-items:end}.headline h2,.notes h2{font-size:clamp(28px,2.58vw,52px);letter-spacing:-.065em;line-height:1.24}.headline p,.notes p{margin-top:12px;color:var(--muted);font-size:15px;letter-spacing:-.02em}.headline span{font:italic 17px Georgia,serif;color:#5b6e64}.films{display:grid;gap:clamp(20px,2.25vw,38px);grid-template-columns:repeat(2,1fr)}.film{text-align:left}.film .still{display:block;aspect-ratio:16/9;position:relative;overflow:hidden;background:#314643;border-radius:3px}.still .play{position:absolute;bottom:16px;left:19px;color:#fff;filter:drop-shadow(1px 2px 4px #01080a);height:46px;width:46px}
+.still time{font-size:13px;font-weight:bold;position:absolute;right:13px;bottom:13px;line-height:1;padding:6px 9px;color:#fff;background:#0c171be6;border-radius:3px}.film h3{font-size:clamp(21px,1.9vw,36px);line-height:1.42;letter-spacing:-.05em;margin-top:17px}.film small{display:block;font-size:14px;color:var(--muted);margin-top:5px}.film:hover h3,.records a:hover,.links a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.gallery{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:9px}.gallery button{position:relative;aspect-ratio:auto;min-height:210px;height:clamp(246px,22vw,401px);overflow:hidden;border-radius:2px;background:#354241}.gallery button:after{display:block;content:'';position:absolute;inset:0;background:linear-gradient(0deg,#061b20c2,transparent 42%)}.gallery span{position:absolute;left:20px;bottom:18px;font-weight:bold;font-size:17px;color:#fff;display:flex;align-items:center;gap:10px;z-index:1}.gallery button:hover span{color:var(--gold)}.gallery img{object-position:57% center}
+.notes{display:grid;grid-template-columns:minmax(180px,1fr) 2fr;gap:7vw;align-items:start;margin:clamp(56px,6vw,120px) 0;padding:clamp(40px,5vw,85px) 0 0;border-top:1px solid #a0aea3}.notes p{line-height:1.8;max-width:36em}.records{padding:22px 0;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--keyline);font-size:14px}.records:first-child{padding-top:0}.records strong{font-size:16px;margin-right:auto;min-width:120px}.records a{display:inline-flex;align-items:center;gap:6px;color:#335449;min-height:34px}.records svg{width:16px}.end{padding:32px var(--g);font-size:13px;background:#132827;color:#d2dedb;flex-wrap:wrap}.end strong{font-size:17px}.end a{text-decoration:underline;text-underline-offset:5px}.links{display:flex;gap:20px;flex-wrap:wrap}
+dialog{background:#102022;color:var(--cream);border:1px solid #536361;width:min(1160px,96vw);border-radius:7px;padding:0;max-height:96dvh;max-width:96vw;overscroll-behavior:contain}body:has(dialog[open]){overflow:hidden}dialog::backdrop{background:#041419ed}.modalhead{padding:13px 20px;position:sticky;top:0;background:#102022;z-index:3}.modalhead h2{font-size:clamp(17px,1.45vw,25px);letter-spacing:-.043em}.modalhead button,.strip button{padding:7px 8px;min-height:40px}.modalhead button{font-size:15px;flex:none;display:flex;gap:8px;align-items:center}.modalhead svg{width:22px;height:22px}video,#artwork{width:100%;display:block;max-height:calc(92dvh - 145px);object-fit:contain;background:#020609}video{aspect-ratio:16/9}video::cue{font-size:clamp(12px,2.15vw,27px);background:#051618df;color:#fff9ec;line-height:1.72}.strip{gap:9px 17px;padding:10px 20px 16px;color:#b9cfcc;flex-wrap:wrap;font-size:14px}.strip button{color:#f3d9a7}.strip button:hover,.modalhead button:hover{color:#fff}.strip a{margin-left:auto;text-decoration:underline;text-underline-offset:5px}.strip button[aria-pressed=true]{color:#fff;border-bottom:2px solid var(--gold)}.strip small{font-size:13px}.strip span{font-size:14px;line-height:1.6}#issue{color:#ffdcac;padding:10px 24px}body{margin:auto}#project{display:none}
+@media(min-width:990px){
+.back img[data-scene="0"]{width:85%;left:15%;object-position:63% center;mask-image:linear-gradient(90deg,transparent 0%,#000 23%)}
+.intro p{max-width:29em}
+}
+@media(min-width:2100px){.body{margin-inline:auto}}
+@media(max-width:990px){.selection .thumb{display:none}.selection strong{font-size:22px}.selection .idx{margin-right:6px}.nav{gap:23px}.notes{grid-template-columns:1fr;gap:26px}.gallery{grid-template-columns:1fr 1fr}.gallery button:first-child{grid-column:1/-1;height:clamp(244px,41vw,350px)}.films:has(.film:nth-child(3)){grid-template-columns:repeat(2,1fr)}.intro p{max-width:27em}}
+@media(max-width:680px){:root{--g:5.7vw}.top{min-height:max(610px,92svh)}header{padding:12px 0;gap:10px}.mark{gap:8px;font-size:17px}.mark svg{width:32px;height:36px}.nav{gap:18px;font-size:13px}.nav a[data-skip]{display:none}.back img[data-scene="0"]{object-position:57% center}.back img[data-scene="1"]{object-position:76% center}.back img[data-scene="2"]{object-position:53% center}.back img{height:74%}.back img[data-scene="0"]{height:clamp(268px,73vw,445px);top:max(47px,calc(28% - 31vw));mask-image:linear-gradient(0deg,transparent 0%,black 19%,black 78%,transparent 100%)}.veil{background:linear-gradient(0deg,#102425 1%,#102425 26%,#0e2126df 40%,transparent 65%,#092126bf 100%)}.intro{padding:clamp(170px,28svh,350px) 0 40px}.intro h1{font-size:clamp(38px,10.6vw,69px);margin:.35em 0 .3em}.intro p{font-size:15px;line-height:1.66;max-width:24em}.intro p br{display:none}.label{font-size:11px;gap:10px}.label:before{width:24px}.row{gap:18px;margin-top:21px}.start,.watch{font-size:14px;gap:8px;min-height:48px}.start{padding:0 16px}.start svg{margin-left:3px}.watch svg{width:31px;height:31px}.watch small{font-size:12px;margin-left:-2px}.selection button{gap:8px;align-items:flex-start;flex-direction:column;padding:16px 2px 23px 0}.selection .idx{font-size:13px;line-height:1}.selection strong{font-size:clamp(15px,4.14vw,22px)}.selection small{font-size:12px;margin-top:4px}.headline span{display:none}.headline p{font-size:14px}.films,.films:has(.film:nth-child(3)){grid-template-columns:1fr;gap:29px}.film h3{margin-top:12px}.film small{margin-top:4px}.gallery button:not(:first-child){min-height:150px;height:33vw}.gallery button:first-child{height:55vw;min-height:166px}.gallery span{font-size:14px;left:13px;bottom:12px;gap:6px}.records{gap:4px 18px;padding-block:18px}.records strong{width:100%;margin-bottom:4px}.notes{margin-bottom:36px}.modalhead,.strip{padding:9px 12px}.strip{gap:3px 6px;font-size:13px}.strip small{font-size:12px}.modalhead button{font-size:13px}.modalhead{gap:4px}.modalhead button{padding-right:0}.strip a{padding:7px 5px}.end{gap:11px}.links{gap:16px}}
+@media(max-width:375px){.row{gap:13px}.nav{gap:10px}.intro p{font-size:14px}.watch small{display:none}.selection strong{font-size:14px}.selection small{font-size:11px}.mark{font-size:15px}.nav{font-size:12px}.label{letter-spacing:.12em}.watch,.start{font-size:13px}.intro{padding-top:172px}}
+@media(orientation:landscape) and (max-height:550px){.back img[data-scene="0"]{height:100%;top:0;mask-image:none}.top{min-height:100svh}.mark svg{width:30px;height:30px}.intro{padding:28px 0}.intro h1{font-size:41px}.intro p{font-size:14px}.row{margin-top:14px}.start,.watch{min-height:43px;font-size:14px}.selection button{padding:11px 0 13px}.selection strong{font-size:17px}.selection small{display:none}.nav{font-size:13px}header{padding:8px 0}.modalhead{padding-block:4px}video,#artwork{max-height:calc(96dvh - 58px)}.back img{height:100%}.veil{background:linear-gradient(90deg,#081c21df,transparent),linear-gradient(0deg,#091e23cc,transparent)}}
+</style><style>.end button{font:inherit;font-weight:700;color:#ecce9e;text-decoration:underline;text-underline-offset:5px;cursor:pointer}.end input{width:min(90vw,385px);padding:10px;font-size:16px;border:1px solid #96a891;border-radius:6px;color:#172e28;background:#faf8f2}.links{align-items:center}.links a,.links button{line-height:1.5;padding-block:8px}.links{row-gap:6px}.records a:focus-visible,.end :focus-visible{outline:2px solid currentColor;outline-offset:4px} #issue{line-height:1.6}</style><meta name="author" content="matrix780726-maker"><meta name="referrer" content="no-referrer"><meta property="og:title" content="시간을 걷는 여행자 · 남해에서 토스카나까지"><meta property="og:description" content="남해의 판옥선과 거북선, 보성과 광주에서 나누는 대화, 산탄드레아 골목을 한곳에서 만나보세요."><meta property="og:type" content="website"><meta property="og:image" content="https://walks-and-waves.daintydecor128.chatgpt.site/Namhae/cover.jpg"><meta property="og:url" content="https://walks-and-waves.daintydecor128.chatgpt.site/"><link rel="canonical" href="https://walks-and-waves.daintydecor128.chatgpt.site/"><meta name="description" content="남해의 판옥선과 거북선, 보성과 광주에서 나누는 대화, 산탄드레아 골목을 한곳에서 만나보세요."></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="go" viewBox="0 0 24 24"><path d="M4 12h15M12 4l8 8-8 8"/></symbol>
+<symbol id="diag" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+<symbol id="plays" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18.5"/><path d="M16 13 27 20 16 27Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="logo" viewBox="0 0 52 52"><path d="M5 34V24a21 21 0 0 1 42 0v10M4 32c16-6 23-7 44-3M4 38c12-5 29-7 44-4M7 43c17-3 18-5 34-3M14 47c9-2 14-2 22-1"/><path d="M13 28q-1-11 3-15 3 5 2 14M25 26v-6l6-4 7 4v6M22 42l4-8-2-4 4-3"/><circle cx="25.6" cy="11.6" r="2.6"/></symbol>
+</defs></svg>
+<main>
+<div class="top" id="trip">
+ <div class="back" aria-hidden="true"><img fetchpriority="high" src="Namhae/cover.jpg" alt="" data-scene="0"><img fetchpriority="low" hidden src="Art/evening.png" alt="" data-scene="1"><img fetchpriority="low" hidden src="SantAndrea/cover.jpg" alt="" data-scene="2"><div class="veil"></div></div>
+ <header>
+  <a class="mark" href="#trip"><svg aria-hidden="true"><use href="#logo"/></svg>시간을 걷는 여행자</a>
+  <nav class="nav" aria-label="여행 모음"><a href="#theater">상영관</a><a data-skip href="#pictures">재현도</a><a href="#notes">자료실</a></nav>
+ </header>
+ <section class="intro" aria-live="polite" aria-atomic="true">
+   <div class="label" id="place" lang="en">NAMHAE　/　KOREA</div>
+   <h1 id="title">남해의 두 배</h1>
+   <p id="lead">거북선의 등 너머로 판옥선의 돛이 보입니다. <br>수면 가까이 내려가 노 끝에서 번지는 물결을 살펴보세요.</p>
+   <div class="row">
+    <a class="start" id="visit" href="Namhae/Namhae09.html"><span>배 둘러보기</span><svg aria-hidden="true"><use href="#go"/></svg></a>
+    <button class="watch" type="button" id="clip"><svg aria-hidden="true"><use href="#plays"/></svg><span>영상 보기</span><small>00:49</small></button>
+   </div>
+ </section>
+ <nav class="selection" aria-label="여행지 선택">
+ <button type="button" aria-pressed="true" data-id="0"><span class="idx">01</span><span class="thumb"><img src="Namhae/cover.jpg" alt=""></span><span><strong>남해의 두 배</strong><small>입체 관람</small></span></button>
+ <button type="button" aria-pressed="false" data-id="1"><span class="idx">02</span><span class="thumb"><img src="Art/evening.png" alt=""></span><span><strong>열선루의 저녁</strong><small>보성 · 광주 대화</small></span></button>
+ <button type="button" aria-pressed="false" data-id="2"><span class="idx">03</span><span class="thumb"><img src="SantAndrea/cover.jpg" alt=""></span><span><strong>산탄드레아</strong><small>골목 산책</small></span></button>
+ </nav>
+</div>
+<div class="body">
+<section id="theater">
+ <div class="headline"><div><h2>상영관</h2><p>영상 아래의 장면 이름을 누르면 그 순간부터 재생됩니다.</p></div><span>Full HD　 /　 24 fps</span></div>
+ <div class="films">
+ 
+ <button type="button" class="film" data-movie="ships"><span class="still"><img loading="lazy" src="Namhae/cover.jpg" alt="겹쳐 보이는 거북선과 판옥선"><svg class="play" aria-hidden="true"><use href="#plays"/></svg><time>00:49</time></span><h3>선소에서 배를 짓다</h3><small>노 젓는 자리에서 갑판까지 · 한국어 해설 자막</small></button>
+ <button type="button" class="film" data-movie="village"><span class="still"><img loading="lazy" src="SantAndrea/wanderer.jpg" alt="가을 햇살 아래 짙은 외투를 입은 방랑자의 뒷모습"><svg class="play" aria-hidden="true"><use href="#plays"/></svg><time>00:30</time></span><h3>집과 주막 사이</h3><small>산탄드레아의 여섯 풍경 · UE 5.9</small></button>
+ </div>
+</section>
+<section id="pictures">
+ <div class="headline"><div><h2>나무로 만든 배</h2><p>3D 모형을 바탕으로 AI로 그린 상상도입니다. 그림을 누르면 크게 열립니다.</p></div><span>Plates　 I – III</span></div>
+ <div class="gallery">
+  <button data-art="0"><img src="Plates/Fleet.png" loading="lazy" alt="나란히 떠 있는 배의 갑판과 덮개"><span>두 척의 갑판 <svg aria-hidden="true"><use href="#diag"/></svg></span></button>
+  <button data-art="1"><img src="Plates/Panokseon.png" loading="lazy" alt="판옥선의 지휘 누각과 돛"><span>판옥선 <svg aria-hidden="true"><use href="#diag"/></svg></span></button>
+  <button data-art="2"><img src="Plates/Geobukseon.png" loading="lazy" alt="거북선 앞에 새긴 용머리"><span>거북선 <svg aria-hidden="true"><use href="#diag"/></svg></span></button>
+ </div>
+</section>
+<section id="notes" class="notes">
+ <div><h2>여행 자료실</h2><p>기록을 읽고 이야기를 더했습니다. 이순신 장군은 정지 삽화로 만납니다. 식탁에서 나누는 말과 광주로의 초대는 창작입니다.</p>
+ <p>배의 비례는 여수시의 현대 거북선과 판옥선 복원 연구를 참고했습니다. 산탄드레아는 공개 지도와 지형 자료를 바탕으로 만든 보행 체험입니다.</p></div>
+ <div>
+ 
+ <div class="records"><strong>남해</strong><a href="Namhae/Namhae09.html">3D 관람 <svg><use href="#diag"/></svg></a><a href="Namhae/angles.jpg">다섯 시점</a><a href="Namhae/sea-states.jpg">물결 비교</a><a href="Namhae/notes.html">제작과 검증</a></div>
+ <div class="records"><strong>보성 · 광주</strong><a href="Yeolseonru/Yeolseonru.html">저녁 초대 <svg><use href="#diag"/></svg></a><a href="Yeolseonru/construction.jpg">건조 12장면</a><a href="Yeolseonru/sources.html">공개 자료</a><a href="Yeolseonru/testing.html">검증</a></div>
+ <div class="records"><strong>토스카나</strong><a href="SantAndrea/SantAndrea09.html">걷기 <svg><use href="#diag"/></svg></a><a href="SantAndrea/shots.jpg">여섯 풍경</a><a href="SantAndrea/comparison.jpg">전후 비교</a><a href="SantAndrea/history.html">지명과 옛 지도</a><a href="SantAndrea/notes.html">출처와 검증</a></div>
+ <div class="records"><strong>삽화와 상상도</strong><a href="Plates/notes.html">그림 제작 과정 <svg><use href="#diag"/></svg></a><a href="Art/evening.png">보성의 등불</a><a href="Plates/InlandSea.png">섬과 산</a></div>
+ </div>
+</section>
+</div></main>
+<footer class="end"><strong>시간을 걷는 여행자</strong><div class="links"><button type="button" id="shareTrip">주소 복사</button><a href="start.html">복싱과 여행 바로가기</a><a href="guide.html">사용 안내와 이용 조건</a><input hidden id="tripURL" type="url" aria-label="여행 주소" readonly><a href="#trip">처음으로 ↑</a></div></footer>
+<dialog id="viewer" aria-labelledby="caption">
+ <div class="modalhead"><h2 id="caption">상영관</h2><button type="button" id="exit" autofocus>닫기 <svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+ <video hidden controls playsinline preload="metadata" id="cinema"></video>
+ <img hidden id="artwork" alt="">
+ <p hidden id="issue">영상이 열리지 않았습니다. 인터넷 연결을 확인하거나 아래의 전체 화면 링크를 눌러 보세요.</p>
+ <div class="strip" id="bar"></div>
+</dialog>
+<script>
+'use strict';
+const by=id=>document.getElementById(id);
+const entries=[
+ ['Namhae/Namhae09.html','남해의 두 배','NAMHAE　/　KOREA','거북선의 등 너머로 판옥선의 돛이 보입니다.','수면 가까이 내려가 노 끝에서 번지는 물결을 살펴보세요.','배 둘러보기','ships'],
+ ['Yeolseonru/Yeolseonru.html','열선루의 저녁','BOSEONG　/　GWANGJU','등불 곁에 앉은 이순신 장군에게 말을 건네세요.','배 짓는 이야기를 듣고 광주 법원 앞으로 초대해 보세요.','대화 시작','ships'],
+ ['SantAndrea/SantAndrea09.html','산탄드레아','TOSCANA　/　ITALIA','방랑자의 뒷모습을 따라 길을 건넙니다.','주막 앞에는 식당 주인이 손님을 기다리고 있습니다.','골목 걷기','village']
+];
+const captions=["WEBVTT\n\n00:00:00.360 --> 00:00:04.730\n스코페티 길을 따라 산탄드레아 마을로 들어선다.\n\n00:00:05.360 --> 00:00:09.730\n길 한쪽의 돌집은 마키아벨리가 머문 알베르가초다.\n\n00:00:10.360 --> 00:00:14.730\n짙은 녹색 외투를 입은 방랑자가 앞서 있다.\n\n00:00:15.360 --> 00:00:19.730\n길 건너 주막 문 앞에 식당 주인이 서 있다.\n\n00:00:20.360 --> 00:00:24.730\n이 집과 주막은 지하 통로로도 이어진다고 한다.\n\n00:00:25.360 --> 00:00:29.730\n지붕 사이로 멀어지는 골목을 돌아본다.\n","WEBVTT\n\n00:00:00.000 --> 00:00:04.000\n나란히 선 두 척, 갑판 위가 어떻게 다를까요?\n\n00:00:04.000 --> 00:00:09.000\n가운데는 평평하게, 양끝은 조금 휘어 오르게 짭니다.\n\n00:00:09.000 --> 00:00:14.000\n옆널을 쌓고 앞뒤를 막아 배의 몸통을 만듭니다.\n\n00:00:14.000 --> 00:00:19.000\n가로로 멍에를 걸고 양쪽 끝에 기둥을 세웁니다.\n\n00:00:19.000 --> 00:00:24.000\n아래에서 노를 젓고 위 갑판에서 싸울 수 있습니다.\n\n00:00:24.000 --> 00:00:29.000\n가운데 누각은 지휘하는 자리입니다.\n\n00:00:29.000 --> 00:00:32.000\n노를 잡는 자리와 포를 살펴보세요.\n\n00:00:32.000 --> 00:00:36.000\n거북선에는 널을 올려 등을 덮습니다.\n\n00:00:36.000 --> 00:00:39.000\n십자로 길을 남기고 송곳을 꽂습니다.\n\n00:00:39.000 --> 00:00:44.000\n용머리의 입에 포구를 냈다고 실록은 전합니다.\n\n00:00:44.000 --> 00:00:49.000\n거북선의 층수와 철판 사용은 아직 의견이 갈립니다.\n"];
+const films={
+ 
+ ships:['선소에서 배를 짓다','Yeolseonru/vessels-1080p.mp4',null,[[0,'두 배'],[4,'밑판'],[14,'골조'],[24,'물결'],[29,'선실'],[32,'덮개'],[39,'용머리']]],
+ village:['집과 주막 사이','SantAndrea/SantAndrea09_UE59.mp4',captions[0],[[0,'도착'],[5,'마키아벨리의 집'],[10,'방랑자'],[15,'길 건너'],[20,'주막'],[25,'돌아보기']]]
+};
+let selected=0,filmKey='',activeTrack='',opener=null;const modal=by('viewer'),video=by('cinema'),picture=by('artwork'),bar=by('bar');
+function choose(i){
+ if(!entries[i])return;selected=i;
+ const [path,title,place,first,next,label,film]=entries[i];
+ document.querySelectorAll('.selection [data-id]').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.id===i)));
+ document.querySelectorAll('.back img').forEach((x,j)=>x.hidden=j!==i);
+ by('title').textContent=title;by('place').textContent=place;by('lead').replaceChildren(first+' ',document.createElement('br'),next);
+ by('visit').href=path;by('visit').querySelector('span').textContent=label;
+ by('clip').querySelector('small').textContent=film==='village'?'00:30':'00:49';by('clip').querySelector('span').textContent=i===1?'배 짓는 영상':'영상 보기';
+}
+document.querySelectorAll('[data-id]').forEach(el=>{el.onclick=()=>choose(+el.dataset.id);el.onkeydown=e=>{let dx=e.code==='ArrowRight'?1:e.code==='ArrowLeft'?-1:0;if(dx){e.preventDefault();const i=(selected+3+dx)%3;choose(i);document.querySelector('[data-id="'+i+'"]').focus()}}});
+function setModal(caption,node){
+ opener=document.activeElement;by('caption').textContent=caption;bar.replaceChildren();by('issue').hidden=true;
+ video.hidden=node!==video;picture.hidden=node!==picture;
+ modal.showModal();modal.scrollTop=0;
+}
+function more(text,path){
+ const a=document.createElement('a');a.href=path;a.textContent=text+' ↗';bar.appendChild(a);
+}
+function chapterActive(){
+ const plays=films[filmKey]?.[3];if(!plays)return;
+ bar.querySelectorAll('[data-time]').forEach((button,i)=>{button.setAttribute('aria-pressed',String(video.currentTime+.002>=plays[i][0]&&(!plays[i+1]||video.currentTime+.002<plays[i+1][0])))});
+}
+function watch(key){
+ let [title,path,cues,ch]=films[key];filmKey=key;setModal(title,video);
+ video.src=path;
+ if(cues){
+  const t=document.createElement('track');t.kind='subtitles';t.srclang='ko';t.label='한국어';t.default=true;activeTrack=URL.createObjectURL(new Blob([cues],{type:'text/vtt;charset=utf-8'}));t.src=activeTrack;video.appendChild(t);t.track.mode='showing';
+ }
+ for(const [n,label] of ch){const b=document.createElement('button');b.type='button';b.dataset.time=n;b.textContent=label;b.title=n+'초부터 보기';b.onclick=()=>{video.currentTime=n;chapterActive();video.play().catch(()=>{})};bar.append(b)}
+ more('전체 화면으로 보기',path);chapterActive();video.play().catch(()=>{});
+}
+function art(index){
+ const btn=document.querySelector('[data-art="'+index+'"]'),img=btn.querySelector('img');
+ setModal(btn.innerText.trim(),picture);picture.alt=img.alt;picture.src=img.getAttribute('src');
+ const note=document.createElement('span');note.textContent='AI 정지 재현도　·　'+img.alt;bar.append(note);more('원본 크기',img.getAttribute('src'));
+}
+video.addEventListener('timeupdate',chapterActive);video.addEventListener('error',()=>{if(filmKey&&video.getAttribute('src'))by('issue').hidden=false});
+modal.addEventListener('close',()=>{filmKey='';video.pause();video.replaceChildren();video.removeAttribute('src');video.load();picture.removeAttribute('src');
+ if(activeTrack)URL.revokeObjectURL(activeTrack);activeTrack='';if(opener)opener.focus({preventScroll:true})});
+by('clip').onclick=()=>watch(entries[selected][6]);by('exit').onclick=()=>modal.close();
+document.querySelectorAll('[data-movie]').forEach(btn=>btn.onclick=()=>watch(btn.dataset.movie));
+document.querySelectorAll('[data-art]').forEach(btn=>btn.onclick=()=>art(+btn.dataset.art));
+modal.addEventListener('click',e=>{if(e.target!==modal)return;const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()});
+const query=new URLSearchParams(location.search),movie=query.get("movie");
+const destinations=["sea","evening","village"];
+choose(Math.max(0,destinations.indexOf(query.get("place"))));
+if(movie==="village"||movie==="ships"){choose(movie==="village"?2:0);watch(movie)}
+const rootURL="https://walks-and-waves.daintydecor128.chatgpt.site/";
+by("shareTrip").onclick=async function(){const el=this;try{await navigator.clipboard.writeText(rootURL);el.textContent="복사 완료";setTimeout(()=>el.textContent="주소 복사",1800)}catch{const x=by("tripURL");x.value=rootURL;x.hidden=false;x.focus();x.select();el.textContent="주소 선택됨"}};
+</script></body></html>

@@ -1,0 +1,1038 @@
+{
+  "project": "SantAndrea09",
+  "stageVersion": "UE 5.9.0 / 61469031",
+  "checkedUTC": "2026-12-18T15:08:07.107Z",
+  "hashWeb": "f386d265b0342fd283f95b861a342dceb5a53cd43d6cbff369258475e2d651ea",
+  "machine": {
+    "os": "Windows 11",
+    "cpu": "Intel Core Ultra 5 125H",
+    "gpu": "Intel Arc Graphics",
+    "driver": "32.0.101.5768",
+    "render": "DX11",
+    "graphics": "ANGLE D3D11 WebGL 2",
+    "screen": "PC + Chrome mobile device emulation"
+  },
+  "bounds": {
+    "extentM": 200,
+    "terrainSamples": 10201,
+    "buildings": 13,
+    "segments": 10,
+    "stepM": 2,
+    "sourceStepM": 10,
+    "distanceM": 9.8489,
+    "wallClearanceM": 1.213,
+    "crossings": 1
+  },
+  "stages": [
+    {
+      "id": "15-plain",
+      "utc": "2026-12-18T12:42:43.606Z",
+      "ended": "2026-12-18T12:43:29.910Z",
+      "engine": 61469031,
+      "output": [
+        1280,
+        720
+      ],
+      "quality": "engine defaults",
+      "mode": "SAPreview",
+      "result": "pass",
+      "art": false,
+      "proxy": true,
+      "images": 20,
+      "seconds": 11.0086,
+      "terrain": 10201,
+      "buildings": 13,
+      "csv": 721
+    },
+    {
+      "id": "24-reflect",
+      "utc": "2026-12-18T12:57:16.473Z",
+      "ended": "2026-12-18T12:59:12.620Z",
+      "engine": 61469031,
+      "output": [
+        1280,
+        720
+      ],
+      "quality": "engine defaults",
+      "mode": "SAPreview",
+      "result": "pass",
+      "art": true,
+      "proxy": true,
+      "images": 20,
+      "seconds": 69.1453,
+      "terrain": 10201,
+      "buildings": 13,
+      "csv": 721
+    },
+    {
+      "id": "39-cast",
+      "utc": "2026-12-18T14:06:00.385Z",
+      "ended": "2026-12-18T14:08:10.464Z",
+      "engine": 61469031,
+      "output": [
+        1280,
+        720
+      ],
+      "quality": "engine defaults",
+      "mode": "SAPreview",
+      "result": "pass",
+      "art": true,
+      "proxy": false,
+      "backOnly": true,
+      "backDot": 0.9983769,
+      "images": 20,
+      "seconds": 35.4954,
+      "terrain": 10201,
+      "buildings": 13,
+      "csv": 721
+    },
+    {
+      "id": "40-dialog",
+      "utc": "2026-12-18T14:08:10.973Z",
+      "ended": "2026-12-18T14:09:24.167Z",
+      "engine": 61469031,
+      "output": [
+        1280,
+        720
+      ],
+      "quality": "engine defaults",
+      "mode": "SAWalk",
+      "result": "pass",
+      "art": true,
+      "proxy": false,
+      "backOnly": true,
+      "backDot": 0.9936033,
+      "images": 9,
+      "seconds": 24.0136,
+      "terrain": 10201,
+      "buildings": 13,
+      "csv": 721
+    },
+    {
+      "id": "41-clock",
+      "utc": "2026-12-18T14:16:02.908Z",
+      "ended": "2026-12-18T14:17:26.738Z",
+      "engine": 61469031,
+      "output": [
+        1280,
+        720
+      ],
+      "quality": "-ExecCmds=r.ScreenPercentage 80,r.Shadow.MaxCSMResolution 1024,r.Shadow.CSM.MaxCascades 2,r.SSR.Quality 0,r.AmbientOcclusionLevels 1,r.BloomQuality 2",
+      "mode": "SARealtime",
+      "result": "pass",
+      "art": true,
+      "proxy": false,
+      "backOnly": true,
+      "backDot": 0.9983769,
+      "images": 1,
+      "seconds": 39.8812,
+      "terrain": 10201,
+      "buildings": 13,
+      "csv": 721,
+      "clock": {
+        "unique": 672,
+        "missed": 48,
+        "wall": 30.0372,
+        "game": 30.0156,
+        "includedTicks": 1120,
+        "medianGameDtMs": 26.142599999999998,
+        "p95GameDtMs": 34.8942,
+        "stopWithR": true
+      }
+    },
+    {
+      "id": "42-walk",
+      "utc": "2026-12-18T14:20:59.432Z",
+      "ended": "2026-12-18T14:24:10.911Z",
+      "engine": 61469031,
+      "output": [
+        1280,
+        720
+      ],
+      "quality": "-ExecCmds=r.ScreenPercentage 80,r.Shadow.MaxCSMResolution 1024,r.Shadow.CSM.MaxCascades 2,r.SSR.Quality 0,r.AmbientOcclusionLevels 1,r.BloomQuality 2",
+      "mode": "SAWalk",
+      "result": "pass",
+      "art": true,
+      "proxy": false,
+      "backOnly": true,
+      "backDot": 0.9936016,
+      "images": 9,
+      "seconds": 144.8551,
+      "terrain": 10201,
+      "buildings": 13,
+      "csv": 721
+    },
+    {
+      "id": "43-film",
+      "utc": "2026-12-18T14:35:10.450Z",
+      "ended": "2026-12-18T14:48:26.424Z",
+      "engine": 61469031,
+      "output": [
+        1920,
+        1080
+      ],
+      "quality": "engine defaults",
+      "mode": "SAFilm",
+      "result": "pass",
+      "art": true,
+      "proxy": false,
+      "backOnly": true,
+      "backDot": 0.9983769,
+      "images": 720,
+      "seconds": 734.2735,
+      "terrain": 10201,
+      "buildings": 13,
+      "csv": 721
+    },
+    {
+      "id": "45-proxy",
+      "utc": "2026-12-18T15:04:42.098Z",
+      "ended": "2026-12-18T15:06:26.323Z",
+      "engine": 61469031,
+      "output": [
+        1280,
+        720
+      ],
+      "quality": "-ExecCmds=r.ScreenPercentage 80,r.Shadow.MaxCSMResolution 1024,r.Shadow.CSM.MaxCascades 2,r.SSR.Quality 0,r.AmbientOcclusionLevels 1,r.BloomQuality 2",
+      "mode": "SARealtime",
+      "result": "pass",
+      "art": true,
+      "proxy": true,
+      "backOnly": false,
+      "backDot": 1,
+      "images": 1,
+      "seconds": 40.8271,
+      "terrain": 10201,
+      "buildings": 13,
+      "csv": 721,
+      "clock": {
+        "unique": 690,
+        "missed": 30,
+        "wall": 30.0347,
+        "game": 30.0089,
+        "includedTicks": 1080,
+        "medianGameDtMs": 27.8601,
+        "p95GameDtMs": 33.7263,
+        "stopWithR": true
+      }
+    },
+    {
+      "id": "46-company",
+      "utc": "2026-12-18T15:06:26.829Z",
+      "ended": "2026-12-18T15:07:56.719Z",
+      "engine": 61469031,
+      "output": [
+        1280,
+        720
+      ],
+      "quality": "-ExecCmds=r.ScreenPercentage 80,r.Shadow.MaxCSMResolution 1024,r.Shadow.CSM.MaxCascades 2,r.SSR.Quality 0,r.AmbientOcclusionLevels 1,r.BloomQuality 2",
+      "mode": "SARealtime",
+      "result": "pass",
+      "art": true,
+      "proxy": false,
+      "backOnly": true,
+      "backDot": 0.9983769,
+      "images": 1,
+      "seconds": 40.6313,
+      "terrain": 10201,
+      "buildings": 13,
+      "csv": 721,
+      "clock": {
+        "unique": 650,
+        "missed": 70,
+        "wall": 30.0371,
+        "game": 30.0107,
+        "includedTicks": 900,
+        "medianGameDtMs": 30.5424,
+        "p95GameDtMs": 60.6006,
+        "stopWithR": true
+      }
+    }
+  ],
+  "web": [
+    {
+      "id": "38-journey",
+      "started": "2026-12-18T13:52:33.596Z",
+      "finished": "2026-12-18T13:53:22.925Z",
+      "gl": [
+        "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      ],
+      "mode": "journey",
+      "layout": [
+        "1440x810",
+        "1024x768",
+        "820x1180",
+        "800x600",
+        "1280x720"
+      ],
+      "actions": [
+        "movement",
+        "look",
+        "restart",
+        "pause",
+        "resume",
+        "to inn",
+        "talk ×4",
+        "letter",
+        "return home",
+        "film",
+        "scrub",
+        "replay",
+        "exit",
+        "help",
+        "map",
+        "sound"
+      ],
+      "frames": [
+        {
+          "id": "01-start",
+          "triangles": 1016760,
+          "calls": 55,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "02-mouse",
+          "triangles": 1016760,
+          "calls": 55,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 0.9999999999804599
+        },
+        {
+          "id": "03-across",
+          "triangles": 920395,
+          "calls": 32,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 0.9997003374578672
+        },
+        {
+          "id": "04-here",
+          "triangles": 923063,
+          "calls": 36,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 0.9999999922583124
+        },
+        {
+          "id": "05-go-home",
+          "triangles": 987380,
+          "calls": 49,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 0.9990145920389119
+        },
+        {
+          "id": "06-home",
+          "triangles": 890983,
+          "calls": 25,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 0.9999999846961438
+        },
+        {
+          "id": "07-end",
+          "triangles": 1016760,
+          "calls": 55,
+          "frame": 719,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "08-guide",
+          "triangles": 890983,
+          "calls": 25,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "08-route",
+          "triangles": 890983,
+          "calls": 25,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 1
+        }
+      ],
+      "leastBack": 0.9990145920389119,
+      "errors": 0
+    },
+    {
+      "id": "38-touch",
+      "started": "2026-12-18T13:55:41.771Z",
+      "finished": "2026-12-18T13:56:22.715Z",
+      "gl": [
+        "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      ],
+      "mode": "touchphone",
+      "layout": [
+        "320x568",
+        "360x740",
+        "844x390",
+        "667x375",
+        "390x844"
+      ],
+      "actions": [
+        "movement",
+        "look",
+        "restart",
+        "pause",
+        "resume",
+        "to inn",
+        "talk ×4",
+        "letter",
+        "return home",
+        "film",
+        "scrub",
+        "replay",
+        "exit",
+        "help",
+        "map",
+        "sound"
+      ],
+      "frames": [
+        {
+          "id": "01-start",
+          "triangles": 786100,
+          "calls": 53,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "02-touch",
+          "triangles": 727221,
+          "calls": 43,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 0.9999999924674061
+        },
+        {
+          "id": "03-across",
+          "triangles": 689703,
+          "calls": 29,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 0.9992266235414233
+        },
+        {
+          "id": "04-here",
+          "triangles": 689703,
+          "calls": 29,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 0.9999999852537186
+        },
+        {
+          "id": "05-go-home",
+          "triangles": 756720,
+          "calls": 47,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 0.9999582448631121
+        },
+        {
+          "id": "06-home",
+          "triangles": 660323,
+          "calls": 23,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 0.9999999990931404
+        },
+        {
+          "id": "07-end",
+          "triangles": 786100,
+          "calls": 53,
+          "frame": 719,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "08-guide",
+          "triangles": 660323,
+          "calls": 23,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "08-route",
+          "triangles": 660323,
+          "calls": 23,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 1
+        }
+      ],
+      "leastBack": 0.9992266235414233,
+      "errors": 0
+    },
+    {
+      "id": "44-web",
+      "started": "2026-12-18T14:56:50.012Z",
+      "finished": "2026-12-18T14:57:23.722Z",
+      "gl": [
+        "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      ],
+      "mode": "proof",
+      "layout": [],
+      "actions": [],
+      "frames": [
+        {
+          "id": "01-start",
+          "triangles": 1016760,
+          "calls": 55,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0062",
+          "triangles": 1016760,
+          "calls": 55,
+          "frame": 61,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0180",
+          "triangles": 909507,
+          "calls": 27,
+          "frame": 179,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0353",
+          "triangles": 983396,
+          "calls": 42,
+          "frame": 352,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0432",
+          "triangles": 920363,
+          "calls": 31,
+          "frame": 431,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0552",
+          "triangles": 920363,
+          "calls": 31,
+          "frame": 551,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0687",
+          "triangles": 1016760,
+          "calls": 55,
+          "frame": 686,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "02-arrive",
+          "triangles": 923063,
+          "calls": 36,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 0.9999999996942825
+        },
+        {
+          "id": "03-host",
+          "triangles": 923063,
+          "calls": 36,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 0.9999999996942825
+        },
+        {
+          "id": "04-answer",
+          "triangles": 923063,
+          "calls": 36,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 0.9999999996942825
+        },
+        {
+          "id": "05-letter",
+          "triangles": 923063,
+          "calls": 36,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 0.9999999996942825
+        },
+        {
+          "id": "06-map",
+          "triangles": 923063,
+          "calls": 36,
+          "frame": -1,
+          "screen": [
+            1280,
+            720
+          ],
+          "error": 0,
+          "back": 0.9999999996942825
+        }
+      ],
+      "leastBack": 0.9999999996942825,
+      "errors": 0
+    },
+    {
+      "id": "44-phone",
+      "started": "2026-12-18T14:57:26.093Z",
+      "finished": "2026-12-18T14:57:48.602Z",
+      "gl": [
+        "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      ],
+      "mode": "phone",
+      "layout": [],
+      "actions": [],
+      "frames": [
+        {
+          "id": "01-start",
+          "triangles": 786100,
+          "calls": 53,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0062",
+          "triangles": 774248,
+          "calls": 50,
+          "frame": 61,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0180",
+          "triangles": 660323,
+          "calls": 23,
+          "frame": 179,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0353",
+          "triangles": 749272,
+          "calls": 42,
+          "frame": 352,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0432",
+          "triangles": 689703,
+          "calls": 29,
+          "frame": 431,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0552",
+          "triangles": 689703,
+          "calls": 29,
+          "frame": 551,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "shot-0687",
+          "triangles": 786100,
+          "calls": 53,
+          "frame": 686,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 1
+        },
+        {
+          "id": "02-arrive",
+          "triangles": 689703,
+          "calls": 29,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 0.9999999931470465
+        },
+        {
+          "id": "03-host",
+          "triangles": 689703,
+          "calls": 29,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 0.9999999931470465
+        },
+        {
+          "id": "04-answer",
+          "triangles": 689703,
+          "calls": 29,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 0.9999999931470465
+        },
+        {
+          "id": "05-letter",
+          "triangles": 689703,
+          "calls": 29,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 0.9999999931470465
+        },
+        {
+          "id": "06-map",
+          "triangles": 689703,
+          "calls": 29,
+          "frame": -1,
+          "screen": [
+            390,
+            844
+          ],
+          "error": 0,
+          "back": 0.9999999931470465
+        }
+      ],
+      "leastBack": 0.9999999931470465,
+      "errors": 0
+    }
+  ],
+  "audit": {
+    "run": "43-film",
+    "task": "delivery",
+    "utc": "2026-12-18T14:55:42.211Z",
+    "format": "PNG",
+    "project": "SA",
+    "engine": "5.9.0",
+    "source": "Data/shots.csv",
+    "sourceSHA256": "72c5466fdb5cc1cde563043711442f7c90eb45ea444c5dc32f99562249217aeb",
+    "matched": 720,
+    "maxXYZcm": 0.000008249002433771692,
+    "maxAngleDeg": 4.996429705528271e-7,
+    "maxHfovDeg": 0.0000017250007147140423,
+    "width": 1920,
+    "height": 1080,
+    "cuts": {
+      "Arrival": 120,
+      "Museum": 120,
+      "Companion": 120,
+      "Crossing": 120,
+      "Osteria": 120,
+      "Return view": 120
+    },
+    "sha256Unique": 720,
+    "backOnly": true,
+    "leastBack": 0.9983769
+  },
+  "film": {
+    "source": "43-film",
+    "codec": "H.264 / AAC",
+    "dimensions": "1920x1080",
+    "timebase": "1/24",
+    "frames": 720,
+    "unique": 720,
+    "seconds": 30,
+    "audioSeconds": 30,
+    "audioPeakDb": -10.273459357645567,
+    "audioRMSdB": -30.892962625665227,
+    "fastStart": true,
+    "sha256": "31c0b6102507d4f938f930175d4c63cda08883cc07077ec1b27ab71573610716",
+    "bytes": 55058875,
+    "checked": "2026-12-18T14:50:51.101Z"
+  },
+  "filmGitHub": {
+    "source": "43-film",
+    "comparedToLocalSHA256": "31c0b6102507d4f938f930175d4c63cda08883cc07077ec1b27ab71573610716",
+    "similarity": {
+      "method": "ffmpeg ssim vs local H.264 master",
+      "samples": 720,
+      "mean": 0.9817222597222232,
+      "min": 0.939687
+    },
+    "codec": "H.264 / AAC",
+    "dimensions": "1920x1080",
+    "timebase": "1/24",
+    "frames": 720,
+    "unique": 720,
+    "seconds": 30,
+    "audioSeconds": 30,
+    "audioPeakDb": -10.273459357645567,
+    "audioRMSdB": -30.892962625665227,
+    "fastStart": true,
+    "sha256": "f2c652e36a4aac7b2abb4907fa359cd1c515584a51b007c3aea721deb8297327",
+    "bytes": 27573392,
+    "checked": "2026-12-18T14:58:22.935Z"
+  },
+  "filmLocation": "film = Windows master. filmGitHub = branch copy from the same 720 UE renders.",
+  "art": {
+    "reuse": {
+      "meshes": 69,
+      "materials": 20,
+      "files": 133,
+      "triangles": 1337391,
+      "bytes": 108640521
+    },
+    "geometry": 42,
+    "total": 52,
+    "refitted": [
+      "Street_43011503_0",
+      "Street_47271542_0",
+      "Street_100143596_0",
+      "Street_581552679_0",
+      "Street_784599948_0",
+      "Street_784599948_1",
+      "Street_844277334_0",
+      "Street_905061463_0",
+      "Street_1188120546_0",
+      "Street_1188120547_0"
+    ],
+    "roads": {
+      "model": "/Game/SA/SM_ScopetiR3_6cb528ab18",
+      "count": 10,
+      "triangles": 2310,
+      "inverted": [
+        [
+          "Street_100143596_0",
+          108
+        ],
+        [
+          "Street_100143596_0",
+          110
+        ],
+        [
+          "Street_905061463_0",
+          346
+        ]
+      ]
+    },
+    "scenery": 70,
+    "lighting": 8
+  },
+  "walk": {
+    "input": "FInputKeyEventArgs / CreateSimulated",
+    "speed": "game step",
+    "rows": 2704,
+    "blocks": {
+      "Osteria_199253623": 17,
+      "Museum_199253614": 17,
+      "Edge": 10
+    },
+    "sawOut": true,
+    "sawBack": true,
+    "posB": [
+      5.00219,
+      -2.99903
+    ],
+    "posA": [
+      -4.02469,
+      -7.01097
+    ],
+    "limit": [
+      36.44403,
+      -97.99906
+    ],
+    "reset": [
+      -4,
+      -7
+    ],
+    "errorB": 0.0023952035404113193,
+    "errorA": 0.027017346279751293,
+    "story": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "actor": {
+    "installedPresets": 29,
+    "studyEditable": true,
+    "rigReady": false,
+    "highRes": false,
+    "merchant": {
+      "east": 6.63,
+      "north": -0.62,
+      "up": 0.492
+    },
+    "backOnly": true,
+    "source": "Lorenzo preview, rear hem and head with custom costume",
+    "napeTris": 6353,
+    "staged": "Ink coat and walking stick",
+    "cloudRig": false
+  },
+  "limits": [
+    "Desktop input injection, no physical handset or keyboard timing test",
+    "No face performance, high-resolution MetaHuman assembly, crowds or 6-DOF tracking",
+    "C mode samples a camera path in real time. Only the separately rendered file is frame-exact.",
+    "Local site details and lighting are interpretative"
+  ]
+}

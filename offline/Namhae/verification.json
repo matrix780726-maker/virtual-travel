@@ -1,0 +1,876 @@
+{
+  "app": "Namhae09.html",
+  "sha": "1523793b1b2d02420a368b6de2817840bc58e5fb2a905b0f1dd36fafc313abef",
+  "webgl": 2,
+  "offline": true,
+  "mouse": "Chrome / Windows",
+  "touch": "Chrome emulated touch / Windows",
+  "performance": "Last rendered interval under current system load, not a guaranteed rate on phones.",
+  "contact": "Closure of the numerical intersection with the triangular mesh, not an absolute physical error in surface height.",
+  "runs": [
+    {
+      "id": "sea03",
+      "mode": "pc",
+      "started": "2026-12-18T15:01:00.655Z",
+      "offline": true,
+      "sha": "1523793b1b2d02420a368b6de2817840bc58e5fb2a905b0f1dd36fafc313abef",
+      "run": "pass",
+      "visits": 1,
+      "external": [],
+      "warnings": [],
+      "errors": [],
+      "frames": [
+        {
+          "name": "01-together",
+          "shot": 0,
+          "clock": 3.1339999999999995,
+          "contacts": 34,
+          "dim": [
+            1366,
+            768
+          ],
+          "bytes": 1202883,
+          "sha": "041fbf99c750c09deff0dcdc2f6cbaeab869b7756bb1ce632ac71312fe1deecb",
+          "view": [
+            0.4,
+            0.303,
+            1
+          ],
+          "water": 1,
+          "resting": false,
+          "sound": false,
+          "actual": 0
+        },
+        {
+          "name": "02-detail",
+          "shot": 1,
+          "clock": 4.983900000000002,
+          "contacts": 18,
+          "dim": [
+            1366,
+            768
+          ],
+          "bytes": 1108662,
+          "sha": "c138e04aa45318652fe6b42454d699239ed2d29a3032c6d93adb46d7bdafab9e",
+          "view": [
+            0.49,
+            0.067,
+            1
+          ],
+          "water": 1,
+          "resting": true,
+          "sound": false,
+          "actual": 41.83409478725158
+        },
+        {
+          "name": "03-detail",
+          "shot": 2,
+          "clock": 4.983900000000002,
+          "contacts": 16,
+          "dim": [
+            1366,
+            768
+          ],
+          "bytes": 1143568,
+          "sha": "cb54b1014e713764142f63f8de644ce03af3c9ed0aaceb681a9c3049cfd8e491",
+          "view": [
+            0.52,
+            0.25,
+            1
+          ],
+          "water": 1,
+          "resting": true,
+          "sound": false,
+          "actual": 41.83409478725158
+        },
+        {
+          "name": "04-detail",
+          "shot": 3,
+          "clock": 4.983900000000002,
+          "contacts": 16,
+          "dim": [
+            1366,
+            768
+          ],
+          "bytes": 1102750,
+          "sha": "0adb23981eb579b4a8f337e010cab9ed8cdf4cdd45a65f8d885140a170d87f2b",
+          "view": [
+            0.78,
+            0.055,
+            1
+          ],
+          "water": 1,
+          "resting": true,
+          "sound": false,
+          "actual": 41.83409478725158
+        },
+        {
+          "name": "05-detail",
+          "shot": 4,
+          "clock": 4.983900000000002,
+          "contacts": 16,
+          "dim": [
+            1366,
+            768
+          ],
+          "bytes": 1236797,
+          "sha": "550047e5d13786087e2dce7a76839cc49d72be72f2d6aad7fe61f86a074aece0",
+          "view": [
+            0.536,
+            0.076,
+            1
+          ],
+          "water": 1,
+          "resting": true,
+          "sound": false,
+          "actual": 41.83409478725158
+        },
+        {
+          "name": "06-flat",
+          "shot": 4,
+          "clock": 4.983900000000002,
+          "contacts": 16,
+          "dim": [
+            1366,
+            768
+          ],
+          "bytes": 1188761,
+          "sha": "c8d34761041c909a9da2ba3e704088266d65a3192d6b2ba5475288f1d5e27662",
+          "view": [
+            0.536,
+            0.076,
+            1
+          ],
+          "water": 0,
+          "resting": true,
+          "sound": false,
+          "actual": 41.83409478725158
+        },
+        {
+          "name": "07-wave",
+          "shot": 4,
+          "clock": 4.983900000000002,
+          "contacts": 16,
+          "dim": [
+            1366,
+            768
+          ],
+          "bytes": 1279010,
+          "sha": "bff8b2f7598b0959a2673614ca91cc2fb9f1c048de9a5a81e500c84828d713b5",
+          "view": [
+            0.536,
+            0.076,
+            1
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 41.83409478725158
+        },
+        {
+          "name": "08-drag",
+          "shot": 4,
+          "clock": 4.983900000000002,
+          "contacts": 16,
+          "dim": [
+            1366,
+            768
+          ],
+          "bytes": 1163307,
+          "sha": "948ed97725a7f18d1018893a44fff3709ea87949046669f940f85bb0cd666912",
+          "view": [
+            1.160375,
+            0.4936562500000001,
+            1.3798847759572466
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 41.83409478725158
+        },
+        {
+          "name": "09-quiet",
+          "shot": 4,
+          "clock": 4.983900000000002,
+          "contacts": 16,
+          "dim": [
+            1366,
+            768
+          ],
+          "bytes": 1370739,
+          "sha": "15a8d7bfe475c4d8c3c708cd942c0a3cd9fcabb71f7f1d2a9a7b2f409cd522ef",
+          "view": [
+            0.536,
+            0.076,
+            0.9999999999999999
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 41.83409478725158
+        },
+        {
+          "name": "10-guide",
+          "shot": 4,
+          "clock": 4.983900000000002,
+          "contacts": 16,
+          "dim": [
+            1366,
+            768
+          ],
+          "bytes": 543068,
+          "sha": "51c7ac89fef758a53eb3402e150b4e593209216e3ad7d28f4fd868cd744b6ff2",
+          "view": [
+            0.536,
+            0.076,
+            0.9999999999999999
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 41.83409478725158
+        },
+        {
+          "name": "12-resize",
+          "shot": 0,
+          "clock": 8.791800000000014,
+          "contacts": 34,
+          "dim": [
+            1828,
+            1028
+          ],
+          "bytes": 2111454,
+          "sha": "088eee1a90c2f8afd2c1c85231c6061721c3c58ee719991b19ba87f66dc8b4e9",
+          "view": [
+            0.4,
+            0.303,
+            1
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 37.43256633270948
+        },
+        {
+          "name": "13-resize",
+          "shot": 0,
+          "clock": 8.791800000000014,
+          "contacts": 34,
+          "dim": [
+            1024,
+            768
+          ],
+          "bytes": 949614,
+          "sha": "f3fd77a98d9e6acde7cbb62affff3dbca18207ceb70d03ea525c93103401b6ee",
+          "view": [
+            0.4,
+            0.303,
+            1
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 37.43256633270948
+        },
+        {
+          "name": "14-resize",
+          "shot": 3,
+          "clock": 8.791800000000014,
+          "contacts": 16,
+          "dim": [
+            768,
+            1024
+          ],
+          "bytes": 805558,
+          "sha": "e4010693a0df6dacf160e95649306c6a9e9356b85d90987f708df71492e2aca1",
+          "view": [
+            0.78,
+            0.055,
+            1
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 37.43256633270948
+        },
+        {
+          "name": "15-resize",
+          "shot": 0,
+          "clock": 8.791800000000014,
+          "contacts": 34,
+          "dim": [
+            868,
+            400
+          ],
+          "bytes": 452003,
+          "sha": "cc19ea724c64687b65895e382cee014637c3a0d4be62f04ae750a541a1b23b0c",
+          "view": [
+            0.4,
+            0.303,
+            1
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 37.43256633270948
+        }
+      ],
+      "actions": [
+        "heave",
+        "oar positions",
+        "freeze",
+        "five cameras",
+        "same-time calm, normal, heavy sea",
+        "mouse drag",
+        "wheel",
+        "reset",
+        "zoom",
+        "clear scene",
+        "notes",
+        "ambient toggle",
+        "save PNG",
+        "keyboard",
+        "escape",
+        "rotation",
+        "responsive"
+      ],
+      "layout": [
+        {
+          "width": 1366,
+          "height": 768,
+          "view": 641,
+          "navSize": 641,
+          "checked": 14,
+          "exceptions": [],
+          "overflow": 0
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "view": 738,
+          "navSize": 738,
+          "checked": 14,
+          "exceptions": [],
+          "overflow": 0
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "view": 538,
+          "navSize": 538,
+          "checked": 14,
+          "exceptions": [],
+          "overflow": 0
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "view": 538,
+          "navSize": 538,
+          "checked": 14,
+          "exceptions": [],
+          "overflow": 0
+        },
+        {
+          "width": 868,
+          "height": 400,
+          "view": 298,
+          "navSize": 298,
+          "checked": 14,
+          "exceptions": [],
+          "overflow": 0
+        }
+      ],
+      "photo": {
+        "width": 1366,
+        "height": 768,
+        "sha256": "87f74214667924aee055f1ecc2dbef9d8d17d7411460281817e2fa77aa5d43f7"
+      },
+      "session": {
+        "draws": 454,
+        "same": true,
+        "lost": 0,
+        "restored": 0,
+        "source": "160",
+        "lastFps": 42.38687658262683,
+        "audit": {
+          "seaFrames": 454,
+          "hits": 14088,
+          "shaft": 3350,
+          "blade": 10738,
+          "maxClosure": 2.7208020661928795e-15
+        },
+        "pack": [
+          {
+            "inputs": 142,
+            "parts": 1,
+            "triangles": 161584
+          },
+          {
+            "inputs": 163,
+            "parts": 2,
+            "triangles": 263848
+          }
+        ],
+        "renderCalls": 101,
+        "triangles": 1910406
+      },
+      "finished": "2026-12-18T15:01:38.409Z"
+    },
+    {
+      "id": "sea04",
+      "mode": "phone",
+      "started": "2026-12-18T15:01:46.670Z",
+      "offline": true,
+      "sha": "1523793b1b2d02420a368b6de2817840bc58e5fb2a905b0f1dd36fafc313abef",
+      "run": "pass",
+      "visits": 1,
+      "external": [],
+      "warnings": [],
+      "errors": [],
+      "frames": [
+        {
+          "name": "01-together",
+          "shot": 0,
+          "clock": 3.200599999999999,
+          "contacts": 34,
+          "dim": [
+            394,
+            852
+          ],
+          "bytes": 363520,
+          "sha": "92288a0c2a7faea1248c7011fc02e44ac41bf46f17eb0a96e12e4a47c84823d4",
+          "view": [
+            0.4,
+            0.303,
+            1
+          ],
+          "water": 1,
+          "resting": false,
+          "sound": false,
+          "actual": 0
+        },
+        {
+          "name": "02-detail",
+          "shot": 1,
+          "clock": 4.550800000000002,
+          "contacts": 18,
+          "dim": [
+            394,
+            852
+          ],
+          "bytes": 354536,
+          "sha": "27548cd642e103bdc08bc23e4d695795930fc709c6520057a67ff4488b263004",
+          "view": [
+            0.49,
+            0.067,
+            1
+          ],
+          "water": 1,
+          "resting": true,
+          "sound": false,
+          "actual": 40.18717313515004
+        },
+        {
+          "name": "03-detail",
+          "shot": 2,
+          "clock": 4.550800000000002,
+          "contacts": 16,
+          "dim": [
+            394,
+            852
+          ],
+          "bytes": 354673,
+          "sha": "680dabd569553fd3ad21448bb470440b11f735f585ff9f8aad047931d76b5672",
+          "view": [
+            0.52,
+            0.25,
+            1
+          ],
+          "water": 1,
+          "resting": true,
+          "sound": false,
+          "actual": 40.18717313515004
+        },
+        {
+          "name": "04-detail",
+          "shot": 3,
+          "clock": 4.550800000000002,
+          "contacts": 16,
+          "dim": [
+            394,
+            852
+          ],
+          "bytes": 353875,
+          "sha": "cdc7fb56d303ca714b76c4c022512f0b2f489a1e2dd0d5c6981362df1ac34f57",
+          "view": [
+            0.78,
+            0.055,
+            1
+          ],
+          "water": 1,
+          "resting": true,
+          "sound": false,
+          "actual": 40.18717313515004
+        },
+        {
+          "name": "05-detail",
+          "shot": 4,
+          "clock": 4.550800000000002,
+          "contacts": 16,
+          "dim": [
+            394,
+            852
+          ],
+          "bytes": 382273,
+          "sha": "60b0d6293cef2b8a59d61307f432aca7c23c979300c557e422fc1e0c023c411f",
+          "view": [
+            0.536,
+            0.076,
+            1
+          ],
+          "water": 1,
+          "resting": true,
+          "sound": false,
+          "actual": 40.18717313515004
+        },
+        {
+          "name": "06-flat",
+          "shot": 4,
+          "clock": 4.550800000000002,
+          "contacts": 16,
+          "dim": [
+            394,
+            852
+          ],
+          "bytes": 375034,
+          "sha": "802e628f86ff8852daec5ddf843e300314f3ecc5a60675531c06d9f6a19796f0",
+          "view": [
+            0.536,
+            0.076,
+            1
+          ],
+          "water": 0,
+          "resting": true,
+          "sound": false,
+          "actual": 40.18717313515004
+        },
+        {
+          "name": "07-wave",
+          "shot": 4,
+          "clock": 4.550800000000002,
+          "contacts": 16,
+          "dim": [
+            394,
+            852
+          ],
+          "bytes": 388508,
+          "sha": "5ca29a432592e9d1719839830110d4b1b3d6f9abadda744dbd971b252dbb417a",
+          "view": [
+            0.536,
+            0.076,
+            1
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 40.18717313515004
+        },
+        {
+          "name": "08-drag",
+          "shot": 4,
+          "clock": 4.550800000000002,
+          "contacts": 16,
+          "dim": [
+            394,
+            852
+          ],
+          "bytes": 372749,
+          "sha": "5a99ffb8d3b3faa575b9f27ca9b0c70fde06cdf632ae4563c209156020e96b2c",
+          "view": [
+            0.2606,
+            -0.003388364433248302,
+            1.5543478260869565
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 40.18717313515004
+        },
+        {
+          "name": "09-quiet",
+          "shot": 4,
+          "clock": 4.550800000000002,
+          "contacts": 16,
+          "dim": [
+            394,
+            852
+          ],
+          "bytes": 349610,
+          "sha": "e6e99f50c0aa96659d5a436d5d977ff2f31c0224d3eeaf35a6a9239583f17772",
+          "view": [
+            0.536,
+            0.076,
+            0.9999999999999999
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 40.18717313515004
+        },
+        {
+          "name": "10-guide",
+          "shot": 4,
+          "clock": 4.550800000000002,
+          "contacts": 16,
+          "dim": [
+            394,
+            852
+          ],
+          "bytes": 78808,
+          "sha": "dabc11305f6bae974c6899fd7fcf507ff21b1946a3dc28518cad968267bed343",
+          "view": [
+            0.536,
+            0.076,
+            0.9999999999999999
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 40.18717313515004
+        },
+        {
+          "name": "12-resize",
+          "shot": 0,
+          "clock": 8.775568000000016,
+          "contacts": 34,
+          "dim": [
+            852,
+            394
+          ],
+          "bytes": 418088,
+          "sha": "e05971997ae1526ee830a585a3c0b1d2267ccefc0abb77e243b33765b0728c4b",
+          "view": [
+            0.4,
+            0.303,
+            1
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 41.836397665969415
+        },
+        {
+          "name": "13-resize",
+          "shot": 0,
+          "clock": 8.775568000000016,
+          "contacts": 34,
+          "dim": [
+            360,
+            800
+          ],
+          "bytes": 330251,
+          "sha": "600d7f67c981df60aab654c2dfe7bb462c25b23c2e469be091e6583e97c25eff",
+          "view": [
+            0.4,
+            0.303,
+            1
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 41.836397665969415
+        },
+        {
+          "name": "14-resize",
+          "shot": 3,
+          "clock": 8.775568000000016,
+          "contacts": 16,
+          "dim": [
+            320,
+            568
+          ],
+          "bytes": 216682,
+          "sha": "b9b03272d0f2b1a69c16a6f1e7bad06c38301b34ab9d473513a5990bfcf93ed1",
+          "view": [
+            0.78,
+            0.055,
+            1
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 41.836397665969415
+        },
+        {
+          "name": "15-resize",
+          "shot": 0,
+          "clock": 8.775568000000016,
+          "contacts": 34,
+          "dim": [
+            412,
+            916
+          ],
+          "bytes": 390066,
+          "sha": "92880582b3f3f87db9a677dbf3ceee2693451b7e7a29a00ae3bafb05b241bdbc",
+          "view": [
+            0.4,
+            0.303,
+            1
+          ],
+          "water": 1.45,
+          "resting": true,
+          "sound": false,
+          "actual": 41.836397665969415
+        }
+      ],
+      "actions": [
+        "heave",
+        "oar positions",
+        "freeze",
+        "five cameras",
+        "same-time calm, normal, heavy sea",
+        "touch drag",
+        "pinch",
+        "reset",
+        "zoom",
+        "clear scene",
+        "notes",
+        "ambient toggle",
+        "save PNG",
+        "rotation",
+        "responsive"
+      ],
+      "layout": [
+        {
+          "width": 393,
+          "height": 852,
+          "view": 361,
+          "navSize": 361,
+          "checked": 14,
+          "exceptions": [],
+          "overflow": 0
+        },
+        {
+          "width": 852,
+          "height": 393,
+          "view": 298,
+          "navSize": 298,
+          "checked": 14,
+          "exceptions": [],
+          "overflow": 0
+        },
+        {
+          "width": 360,
+          "height": 800,
+          "view": 328,
+          "navSize": 328,
+          "checked": 14,
+          "exceptions": [],
+          "overflow": 0
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "view": 296,
+          "navSize": 296,
+          "checked": 14,
+          "exceptions": [],
+          "overflow": 0
+        },
+        {
+          "width": 411,
+          "height": 915,
+          "view": 379,
+          "navSize": 379,
+          "checked": 14,
+          "exceptions": [],
+          "overflow": 0
+        }
+      ],
+      "photo": {
+        "width": 394,
+        "height": 852,
+        "sha256": "80fc44d83badbe8fd56c192470576950ada44df07dd80d64b442f8cdce081807"
+      },
+      "session": {
+        "draws": 450,
+        "same": true,
+        "lost": 0,
+        "restored": 0,
+        "source": "160",
+        "lastFps": 42.77777777777778,
+        "audit": {
+          "seaFrames": 450,
+          "hits": 14060,
+          "shaft": 3332,
+          "blade": 10728,
+          "maxClosure": 2.2669779644224757e-15
+        },
+        "pack": [
+          {
+            "inputs": 142,
+            "parts": 1,
+            "triangles": 161584
+          },
+          {
+            "inputs": 163,
+            "parts": 2,
+            "triangles": 263848
+          }
+        ],
+        "renderCalls": 36,
+        "triangles": 659476
+      },
+      "finished": "2026-12-18T15:02:14.967Z"
+    }
+  ],
+  "gallery": [
+    {
+      "file": "cover.jpg",
+      "sha256": "94f1c548f07498ef73446577fee7fa996f0bf5b984ef981314920344dbdf4de5",
+      "width": 1366,
+      "height": 768,
+      "images": [
+        "11-photo.png"
+      ]
+    },
+    {
+      "file": "angles.jpg",
+      "sha256": "9f8430f0d56cbd02f5b05d5c629aa49eb8dde53e764b65bbe9af21f6725bc964",
+      "width": 1366,
+      "height": 1158,
+      "images": [
+        "01-together.png",
+        "02-detail.png",
+        "03-detail.png",
+        "04-detail.png",
+        "05-detail.png",
+        "09-quiet.png"
+      ]
+    },
+    {
+      "file": "sea-states.jpg",
+      "sha256": "9febf7f29a445463a302c99d40686d12bf0a4c3da518e6765f2eb99c8dbe0a0d",
+      "width": 1080,
+      "height": 1836,
+      "images": [
+        "06-flat.png",
+        "05-detail.png",
+        "07-wave.png"
+      ]
+    },
+    {
+      "file": "mobile.jpg",
+      "sha256": "94c9c3628087d44833a3a8ab66b3f59f4d3202e0cb4c3b4a875c5af3e46a578b",
+      "width": 1594,
+      "height": 852,
+      "images": [
+        "01-together.png",
+        "04-detail.png",
+        "07-wave.png",
+        "10-guide.png"
+      ]
+    }
+  ]
+}

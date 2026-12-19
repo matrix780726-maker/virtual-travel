@@ -1,0 +1,24 @@
+# Local settings and unreviewed personal material
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+*.p12
+*.log
+*.url
+.private/
+private/
+secrets/
+family/
+photos/
+raw-photos/
+개인사진/
+가족사진/
+.openai/
+.vscode/
+.cache/
+node_modules/
+.DS_Store
+Thumbs.db
+Desktop.ini

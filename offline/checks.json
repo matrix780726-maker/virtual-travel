@@ -1,0 +1,826 @@
+{
+  "id": "show03",
+  "stage": "first",
+  "trip": "bc86c367be4c7db5cf8d1f5eaf838257416b7637104c13f7976911aa60e1813e",
+  "offline": true,
+  "layouts": [
+    {
+      "where": "entry",
+      "tag": "pc",
+      "viewport": [
+        1440,
+        900
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": null,
+      "buttonY": null,
+      "header": "복싱과 가상여행"
+    },
+    {
+      "where": "entry",
+      "tag": "pc",
+      "viewport": [
+        1366,
+        768
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": null,
+      "buttonY": null,
+      "header": "복싱과 가상여행"
+    },
+    {
+      "where": "entry",
+      "tag": "pc",
+      "viewport": [
+        1030,
+        666
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": null,
+      "buttonY": null,
+      "header": "복싱과 가상여행"
+    },
+    {
+      "where": "entry",
+      "tag": "pc",
+      "viewport": [
+        940,
+        720
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": null,
+      "buttonY": null,
+      "header": "복싱과 가상여행"
+    },
+    {
+      "where": "entry",
+      "tag": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": null,
+      "buttonY": null,
+      "header": "복싱과 가상여행"
+    },
+    {
+      "where": "trip-0",
+      "tag": "pc",
+      "viewport": [
+        1440,
+        900
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": 554.171875,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "trip-1",
+      "tag": "pc",
+      "viewport": [
+        1440,
+        900
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Yeolseonru/Yeolseonru.html",
+      "buttonY": 554.171875,
+      "header": "열선루의 저녁"
+    },
+    {
+      "where": "trip-2",
+      "tag": "pc",
+      "viewport": [
+        1440,
+        900
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "SantAndrea/SantAndrea09.html",
+      "buttonY": 554.171875,
+      "header": "산탄드레아"
+    },
+    {
+      "where": "trip-0",
+      "tag": "pc",
+      "viewport": [
+        1366,
+        768
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": 488.3125,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "trip-1",
+      "tag": "pc",
+      "viewport": [
+        1366,
+        768
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Yeolseonru/Yeolseonru.html",
+      "buttonY": 488.3125,
+      "header": "열선루의 저녁"
+    },
+    {
+      "where": "trip-2",
+      "tag": "pc",
+      "viewport": [
+        1366,
+        768
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "SantAndrea/SantAndrea09.html",
+      "buttonY": 488.3125,
+      "header": "산탄드레아"
+    },
+    {
+      "where": "trip-0",
+      "tag": "pc",
+      "viewport": [
+        1030,
+        666
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": 448.953125,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "trip-1",
+      "tag": "pc",
+      "viewport": [
+        1030,
+        666
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Yeolseonru/Yeolseonru.html",
+      "buttonY": 448.953125,
+      "header": "열선루의 저녁"
+    },
+    {
+      "where": "trip-2",
+      "tag": "pc",
+      "viewport": [
+        1030,
+        666
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "SantAndrea/SantAndrea09.html",
+      "buttonY": 448.953125,
+      "header": "산탄드레아"
+    },
+    {
+      "where": "trip-0",
+      "tag": "pc",
+      "viewport": [
+        940,
+        720
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": 449.3125,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "trip-1",
+      "tag": "pc",
+      "viewport": [
+        940,
+        720
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Yeolseonru/Yeolseonru.html",
+      "buttonY": 449.3125,
+      "header": "열선루의 저녁"
+    },
+    {
+      "where": "trip-2",
+      "tag": "pc",
+      "viewport": [
+        940,
+        720
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "SantAndrea/SantAndrea09.html",
+      "buttonY": 449.3125,
+      "header": "산탄드레아"
+    },
+    {
+      "where": "trip-0",
+      "tag": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": 637.65625,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "trip-1",
+      "tag": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Yeolseonru/Yeolseonru.html",
+      "buttonY": 637.65625,
+      "header": "열선루의 저녁"
+    },
+    {
+      "where": "trip-2",
+      "tag": "pc",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "SantAndrea/SantAndrea09.html",
+      "buttonY": 637.65625,
+      "header": "산탄드레아"
+    },
+    {
+      "where": "dialog-ships",
+      "tag": "pc",
+      "viewport": [
+        1440,
+        900
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": -199.828125,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "dialog-village",
+      "tag": "pc",
+      "viewport": [
+        1440,
+        900
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": -199.828125,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "entry",
+      "tag": "phone",
+      "viewport": [
+        393,
+        852
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": null,
+      "buttonY": null,
+      "header": "복싱과 가상여행"
+    },
+    {
+      "where": "entry",
+      "tag": "phone",
+      "viewport": [
+        360,
+        800
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": null,
+      "buttonY": null,
+      "header": "복싱과 가상여행"
+    },
+    {
+      "where": "entry",
+      "tag": "phone",
+      "viewport": [
+        320,
+        568
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": null,
+      "buttonY": null,
+      "header": "복싱과 가상여행"
+    },
+    {
+      "where": "entry",
+      "tag": "phone",
+      "viewport": [
+        820,
+        390
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": null,
+      "buttonY": null,
+      "header": "복싱과 가상여행"
+    },
+    {
+      "where": "entry",
+      "tag": "phone",
+      "viewport": [
+        775,
+        1024
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": null,
+      "buttonY": null,
+      "header": "복싱과 가상여행"
+    },
+    {
+      "where": "entry",
+      "tag": "phone",
+      "viewport": [
+        411,
+        890
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": null,
+      "buttonY": null,
+      "header": "복싱과 가상여행"
+    },
+    {
+      "where": "trip-0",
+      "tag": "phone",
+      "viewport": [
+        393,
+        852
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": 577.796875,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "trip-1",
+      "tag": "phone",
+      "viewport": [
+        393,
+        852
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Yeolseonru/Yeolseonru.html",
+      "buttonY": 577.796875,
+      "header": "열선루의 저녁"
+    },
+    {
+      "where": "trip-2",
+      "tag": "phone",
+      "viewport": [
+        393,
+        852
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "SantAndrea/SantAndrea09.html",
+      "buttonY": 577.796875,
+      "header": "산탄드레아"
+    },
+    {
+      "where": "trip-0",
+      "tag": "phone",
+      "viewport": [
+        360,
+        800
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": 517.109375,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "trip-1",
+      "tag": "phone",
+      "viewport": [
+        360,
+        800
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Yeolseonru/Yeolseonru.html",
+      "buttonY": 528.71875,
+      "header": "열선루의 저녁"
+    },
+    {
+      "where": "trip-2",
+      "tag": "phone",
+      "viewport": [
+        360,
+        800
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "SantAndrea/SantAndrea09.html",
+      "buttonY": 517.109375,
+      "header": "산탄드레아"
+    },
+    {
+      "where": "trip-0",
+      "tag": "phone",
+      "viewport": [
+        320,
+        568
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": 465.59375,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "trip-1",
+      "tag": "phone",
+      "viewport": [
+        320,
+        568
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Yeolseonru/Yeolseonru.html",
+      "buttonY": 465.59375,
+      "header": "열선루의 저녁"
+    },
+    {
+      "where": "trip-2",
+      "tag": "phone",
+      "viewport": [
+        320,
+        568
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "SantAndrea/SantAndrea09.html",
+      "buttonY": 465.59375,
+      "header": "산탄드레아"
+    },
+    {
+      "where": "trip-0",
+      "tag": "phone",
+      "viewport": [
+        820,
+        390
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": 294.3125,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "trip-1",
+      "tag": "phone",
+      "viewport": [
+        820,
+        390
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Yeolseonru/Yeolseonru.html",
+      "buttonY": 294.3125,
+      "header": "열선루의 저녁"
+    },
+    {
+      "where": "trip-2",
+      "tag": "phone",
+      "viewport": [
+        820,
+        390
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "SantAndrea/SantAndrea09.html",
+      "buttonY": 294.3125,
+      "header": "산탄드레아"
+    },
+    {
+      "where": "trip-0",
+      "tag": "phone",
+      "viewport": [
+        775,
+        1024
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": 589.578125,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "trip-1",
+      "tag": "phone",
+      "viewport": [
+        775,
+        1024
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Yeolseonru/Yeolseonru.html",
+      "buttonY": 589.578125,
+      "header": "열선루의 저녁"
+    },
+    {
+      "where": "trip-2",
+      "tag": "phone",
+      "viewport": [
+        775,
+        1024
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "SantAndrea/SantAndrea09.html",
+      "buttonY": 589.578125,
+      "header": "산탄드레아"
+    },
+    {
+      "where": "trip-0",
+      "tag": "phone",
+      "viewport": [
+        411,
+        890
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": 601.84375,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "trip-1",
+      "tag": "phone",
+      "viewport": [
+        411,
+        890
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Yeolseonru/Yeolseonru.html",
+      "buttonY": 601.84375,
+      "header": "열선루의 저녁"
+    },
+    {
+      "where": "trip-2",
+      "tag": "phone",
+      "viewport": [
+        411,
+        890
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "SantAndrea/SantAndrea09.html",
+      "buttonY": 601.84375,
+      "header": "산탄드레아"
+    },
+    {
+      "where": "dialog-ships",
+      "tag": "phone",
+      "viewport": [
+        393,
+        852
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": -87.203125,
+      "header": "남해의 두 배"
+    },
+    {
+      "where": "dialog-village",
+      "tag": "phone",
+      "viewport": [
+        393,
+        852
+      ],
+      "overflow": 0,
+      "exceptions": [],
+      "broken": [],
+      "route": "Namhae/Namhae09.html",
+      "buttonY": -88.203125,
+      "header": "남해의 두 배"
+    }
+  ],
+  "visits": [
+    [
+      "pc",
+      "Play/시작.html",
+      "복싱과 가상여행 · 시작"
+    ],
+    [
+      "pc",
+      "delivery/Travel09/index.html",
+      "시간을 걷는 여행자 · 남해에서 토스카나까지"
+    ],
+    [
+      "phone",
+      "Play/시작.html",
+      "복싱과 가상여행 · 시작"
+    ],
+    [
+      "phone",
+      "delivery/Travel09/index.html",
+      "시간을 걷는 여행자 · 남해에서 토스카나까지"
+    ]
+  ],
+  "clips": [
+    {
+      "key": "ships",
+      "run": "pc",
+      "status": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 49,
+        "tracks": 0,
+        "marks": [
+          0,
+          4,
+          14,
+          24,
+          29,
+          32,
+          39
+        ],
+        "error": false
+      }
+    },
+    {
+      "key": "village",
+      "run": "pc",
+      "status": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 30,
+        "tracks": 1,
+        "cues": 6,
+        "marks": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "error": false
+      }
+    },
+    {
+      "key": "ships",
+      "run": "phone",
+      "status": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 49,
+        "tracks": 0,
+        "marks": [
+          0,
+          4,
+          14,
+          24,
+          29,
+          32,
+          39
+        ],
+        "error": false
+      }
+    },
+    {
+      "key": "village",
+      "run": "phone",
+      "status": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 30,
+        "tracks": 1,
+        "cues": 6,
+        "marks": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "error": false
+      }
+    }
+  ],
+  "pictures": [
+    [
+      "pc",
+      0,
+      1672
+    ],
+    [
+      "pc",
+      1,
+      1672
+    ],
+    [
+      "pc",
+      2,
+      1672
+    ],
+    [
+      "phone",
+      0,
+      1672
+    ],
+    [
+      "phone",
+      1,
+      1672
+    ],
+    [
+      "phone",
+      2,
+      1672
+    ]
+  ],
+  "input": [
+    "pc play hero",
+    "phone play hero"
+  ],
+  "external": [],
+  "errors": [],
+  "started": "2026-12-18T15:25:54.138Z",
+  "run": "pass",
+  "chrome": "159.0.8154.59",
+  "finished": "2026-12-18T15:26:42.169Z"
+}
