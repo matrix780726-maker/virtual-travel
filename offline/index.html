@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#122525"><meta name="color-scheme" content="light dark">
-<title>시간을 걷는 여행자 · 남해에서 토스카나까지</title>
+<title>시간을 걷는 여행자 · 남해 · 보성 · 산탄드레아 · 상해</title>
 <style>
 :root{--ink:#152d2c;--muted:#526563;--paper:#f6f3e9;--cream:#fffbef;--gold:#f1cd91;--serif:Batang,'바탕',Georgia,'Noto Serif KR','AppleMyungjo',serif;--g:clamp(22px,6vw,134px);--keyline:#bac2b8}
 *{box-sizing:border-box}body,h1,h2,h3,p,figure{margin:0}body{background:var(--paper);color:var(--ink);font:16px/1.69 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:anywhere}button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent;font:inherit;color:inherit;cursor:pointer}button{background:none;border:0;padding:0}a{text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #fbaf37;outline-offset:5px}svg{flex:none;height:1.25em;width:1.25em;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}*[hidden]{display:none!important}img{display:block;object-fit:cover;width:100%;height:100%}
@@ -28,6 +28,41 @@ dialog{background:#102022;color:var(--cream);border:1px solid #536361;width:min(
 @media(max-width:680px){:root{--g:5.7vw}.top{min-height:max(610px,92svh)}header{padding:12px 0;gap:10px}.mark{gap:8px;font-size:17px}.mark svg{width:32px;height:36px}.nav{gap:18px;font-size:13px}.nav a[data-skip]{display:none}.back img[data-scene="0"]{object-position:57% center}.back img[data-scene="1"]{object-position:76% center}.back img[data-scene="2"]{object-position:53% center}.back img{height:74%}.back img[data-scene="0"]{height:clamp(268px,73vw,445px);top:max(47px,calc(28% - 31vw));mask-image:linear-gradient(0deg,transparent 0%,black 19%,black 78%,transparent 100%)}.veil{background:linear-gradient(0deg,#102425 1%,#102425 26%,#0e2126df 40%,transparent 65%,#092126bf 100%)}.intro{padding:clamp(170px,28svh,350px) 0 40px}.intro h1{font-size:clamp(38px,10.6vw,69px);margin:.35em 0 .3em}.intro p{font-size:15px;line-height:1.66;max-width:24em}.intro p br{display:none}.label{font-size:11px;gap:10px}.label:before{width:24px}.row{gap:18px;margin-top:21px}.start,.watch{font-size:14px;gap:8px;min-height:48px}.start{padding:0 16px}.start svg{margin-left:3px}.watch svg{width:31px;height:31px}.watch small{font-size:12px;margin-left:-2px}.selection button{gap:8px;align-items:flex-start;flex-direction:column;padding:16px 2px 23px 0}.selection .idx{font-size:13px;line-height:1}.selection strong{font-size:clamp(15px,4.14vw,22px)}.selection small{font-size:12px;margin-top:4px}.headline span{display:none}.headline p{font-size:14px}.films,.films:has(.film:nth-child(3)){grid-template-columns:1fr;gap:29px}.film h3{margin-top:12px}.film small{margin-top:4px}.gallery button:not(:first-child){min-height:150px;height:33vw}.gallery button:first-child{height:55vw;min-height:166px}.gallery span{font-size:14px;left:13px;bottom:12px;gap:6px}.records{gap:4px 18px;padding-block:18px}.records strong{width:100%;margin-bottom:4px}.notes{margin-bottom:36px}.modalhead,.strip{padding:9px 12px}.strip{gap:3px 6px;font-size:13px}.strip small{font-size:12px}.modalhead button{font-size:13px}.modalhead{gap:4px}.modalhead button{padding-right:0}.strip a{padding:7px 5px}.end{gap:11px}.links{gap:16px}}
 @media(max-width:375px){.row{gap:13px}.nav{gap:10px}.intro p{font-size:14px}.watch small{display:none}.selection strong{font-size:14px}.selection small{font-size:11px}.mark{font-size:15px}.nav{font-size:12px}.label{letter-spacing:.12em}.watch,.start{font-size:13px}.intro{padding-top:172px}}
 @media(orientation:landscape) and (max-height:550px){.back img[data-scene="0"]{height:100%;top:0;mask-image:none}.top{min-height:100svh}.mark svg{width:30px;height:30px}.intro{padding:28px 0}.intro h1{font-size:41px}.intro p{font-size:14px}.row{margin-top:14px}.start,.watch{min-height:43px;font-size:14px}.selection button{padding:11px 0 13px}.selection strong{font-size:17px}.selection small{display:none}.nav{font-size:13px}header{padding:8px 0}.modalhead{padding-block:4px}video,#artwork{max-height:calc(96dvh - 58px)}.back img{height:100%}.veil{background:linear-gradient(90deg,#081c21df,transparent),linear-gradient(0deg,#091e23cc,transparent)}}
+
+/* Four destinations share the original stage. */
+.selection{grid-template-columns:repeat(4,minmax(0,1fr))}
+.selection button{gap:clamp(7px,1vw,17px);padding-right:6px}
+.selection .thumb{width:clamp(54px,6vw,110px);height:clamp(44px,4.1vw,75px)}
+.selection strong{font-size:clamp(16px,1.4vw,29px);word-break:keep-all}
+.back img[data-scene="3"]{object-position:63% 52%}
+.top:has([data-id="3"][aria-pressed=true]) .veil{background:linear-gradient(90deg,#091d23db 0%,#091d2385 38%,#091d2310 88%),linear-gradient(0deg,#071c23eb 0%,transparent 48%,#0e222d82 100%)}
+.meetShanghai[hidden]{display:none}.meetShanghai{display:inline-flex;align-items:center;color:var(--gold);font-size:15px;gap:6px;border-bottom:1px solid #ffffff60;min-height:38px}
+.meetShanghai svg{width:18px;height:18px}.row{flex-wrap:wrap}
+.films a.film{color:inherit;text-decoration:none}.films a.film:focus-visible,.meetShanghai:focus-visible{outline:3px solid #b6954b;outline-offset:5px}
+@media(max-width:1130px){.selection .thumb{display:none}.selection strong{font-size:clamp(16px,2vw,21px)}}
+@media(max-width:680px){
+ .selection{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:13px}
+ .selection button{flex-direction:row;align-items:center;gap:6px;padding:10px 0;min-height:57px}
+ .selection .idx{font-size:12px;margin-right:1px;min-width:17px}
+ .selection strong{font-size:clamp(15px,4.15vw,20px)}
+ .selection small{font-size:12px;margin-top:2px}
+ .top:has([data-id="3"][aria-pressed=true]) .veil{background:linear-gradient(0deg,#102425 8%,#102425 28%,#0e2126eb 42%,transparent 76%,#092126d9 100%)}
+ .top .intro{padding:clamp(120px,25svh,310px) 0 23px}
+ .intro .row{gap:13px}.row:has(.meetShanghai:not([hidden])){column-gap:14px;row-gap:5px}
+ .meetShanghai{font-size:14px;min-height:38px}.meetShanghai svg{display:none}
+ .row:has(.meetShanghai:not([hidden])) .watch small{display:none}
+ .row:has(.meetShanghai:not([hidden])) .start{padding:0 13px}
+ .top .intro h1{font-size:clamp(35px,10.35vw,66px)}
+ .selection button[aria-pressed=true]:before{height:2px;top:-1px}
+}
+@media(max-height:660px) and (orientation:portrait){.top{min-height:100svh}.top .intro{padding:clamp(75px,17svh,111px) 0 15px}.selection button{min-height:51px;padding:8px 0}.top .intro h1{line-height:1.15}.intro .row{margin-top:14px}.intro p{line-height:1.51}}
+@media(max-width:377px){.row:has(.meetShanghai:not([hidden])){column-gap:11px}.row:has(.meetShanghai:not([hidden])) .start svg{display:none}.meetShanghai{font-size:13px}.intro p{font-size:14px}}
+@media(orientation:landscape) and (max-height:550px){
+ .selection{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:6px}
+ .selection button{padding:8px 1px;min-height:48px;align-items:center;flex-direction:row;gap:4px}
+ .selection .idx,.selection small{display:none}.selection strong{font-size:clamp(14px,2.2vw,18px)}
+ .top .intro{padding:18px 0 14px}.top .intro h1{font-size:clamp(31px,5.4vw,50px)}.meetShanghai{font-size:14px}
+}
 </style></head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
@@ -38,7 +73,7 @@ dialog{background:#102022;color:var(--cream);border:1px solid #536361;width:min(
 </defs></svg>
 <main>
 <div class="top" id="trip">
- <div class="back" aria-hidden="true"><img src="Namhae/cover.jpg" alt="" data-scene="0"><img hidden src="Art/evening.png" alt="" data-scene="1"><img hidden src="SantAndrea/cover.jpg" alt="" data-scene="2"><div class="veil"></div></div>
+ <div class="back" aria-hidden="true"><img src="Namhae/cover.jpg" alt="" data-scene="0"><img hidden src="Art/evening.png" alt="" data-scene="1"><img hidden src="SantAndrea/cover.jpg" alt="" data-scene="2"><img fetchpriority="low" hidden src="../Shanghai/photos/kt5.jpg" alt="" data-scene="3"><div class="veil"></div></div>
  <header>
   <a class="mark" href="#trip"><svg aria-hidden="true"><use href="#logo"/></svg>시간을 걷는 여행자</a>
   <nav class="nav" aria-label="여행 모음"><a href="#theater">상영관</a><a data-skip href="#pictures">재현도</a><a href="#notes">자료실</a></nav>
@@ -50,21 +85,25 @@ dialog{background:#102022;color:var(--cream);border:1px solid #536361;width:min(
    <div class="row">
     <a class="start" id="visit" href="Namhae/Namhae09.html"><span>배 둘러보기</span><svg aria-hidden="true"><use href="#go"/></svg></a>
     <button class="watch" type="button" id="clip"><svg aria-hidden="true"><use href="#plays"/></svg><span>영상 보기</span><small>00:49</small></button>
+    <a class="meetShanghai" id="meetShanghai" hidden href="../Shanghai/index.html#story">이야기 여행 <svg aria-hidden="true"><use href="#go"/></svg></a>
    </div>
  </section>
  <nav class="selection" aria-label="여행지 선택">
  <button type="button" aria-pressed="true" data-id="0"><span class="idx">01</span><span class="thumb"><img src="Namhae/cover.jpg" alt=""></span><span><strong>남해의 두 배</strong><small>입체 관람</small></span></button>
  <button type="button" aria-pressed="false" data-id="1"><span class="idx">02</span><span class="thumb"><img src="Art/evening.png" alt=""></span><span><strong>열선루의 저녁</strong><small>보성 · 광주 대화</small></span></button>
  <button type="button" aria-pressed="false" data-id="2"><span class="idx">03</span><span class="thumb"><img src="SantAndrea/cover.jpg" alt=""></span><span><strong>산탄드레아</strong><small>골목 산책</small></span></button>
+ <button type="button" aria-pressed="false" data-id="3"><span class="idx">04</span><span class="thumb"><img src="../Shanghai/thumbs/kt5.jpg" alt=""></span><span><strong>상해 한인촌</strong><small>산책 · 이야기</small></span></button>
  </nav>
 </div>
 <div class="body">
 <section id="theater">
- <div class="headline"><div><h2>상영관</h2><p>영상 아래의 장면 이름을 누르면 그 순간부터 재생됩니다.</p></div><span>Full HD　 /　 24 fps</span></div>
+ <div class="headline"><div><h2>상영관</h2><p>제목을 누르면 영상을 엽니다. 상해 영상은 액자에서 한국어로 볼 수 있어요.</p></div><span>상영작　/　04</span></div>
  <div class="films">
  
  <button type="button" class="film" data-movie="ships"><span class="still"><img loading="lazy" src="Namhae/cover.jpg" alt="겹쳐 보이는 거북선과 판옥선"><svg class="play" aria-hidden="true"><use href="#plays"/></svg><time>00:49</time></span><h3>선소에서 배를 짓다</h3><small>노 젓는 자리에서 갑판까지 · 한국어 해설 자막</small></button>
  <button type="button" class="film" data-movie="village"><span class="still"><img loading="lazy" src="SantAndrea/wanderer.jpg" alt="가을 햇살 아래 짙은 외투를 입은 방랑자의 뒷모습"><svg class="play" aria-hidden="true"><use href="#plays"/></svg><time>00:30</time></span><h3>집과 주막 사이</h3><small>산탄드레아의 여섯 풍경 · UE 5.9</small></button>
+ <a class="film" id="shanghaiMarket" href="https://walks-and-waves.daintydecor128.chatgpt.site/Shanghai/shanghai2.html?start=watch0#watch0"><span class="still"><img loading="lazy" src="../Shanghai/photos/hong.jpg" alt="2022년 홍췐루의 거리 표지와 주변 상가"><svg class="play" aria-hidden="true"><use href="#plays"/></svg><time>01:05</time></span><h3>천사마트에서 김치 사는 날</h3><small>한인촌 현장 기록 · 영어 원음과 한국어 대사 · 인터넷</small></a>
+ <a class="film" id="shanghaiRiver" href="../Shanghai/shanghai2.html#1937"><span class="still"><img loading="lazy" src="../Shanghai/riverPoster.jpg" alt="1937년 상하이의 16㎜ 필름"><svg class="play" aria-hidden="true"><use href="#plays"/></svg><time>02:15</time></span><h3>1937년, 강에서 거리로</h3><small>상하이의 배와 골목 · 무성 기록과 한국어 장면 해설</small></a>
  </div>
 </section>
 <section id="pictures">
@@ -83,6 +122,7 @@ dialog{background:#102022;color:var(--cream);border:1px solid #536361;width:min(
  <div class="records"><strong>남해</strong><a href="Namhae/Namhae09.html">3D 관람 <svg><use href="#diag"/></svg></a><a href="Namhae/angles.jpg">다섯 시점</a><a href="Namhae/sea-states.jpg">물결 비교</a><a href="Namhae/README.md">제작과 검증</a></div>
  <div class="records"><strong>보성 · 광주</strong><a href="Yeolseonru/Yeolseonru.html">저녁 초대 <svg><use href="#diag"/></svg></a><a href="Yeolseonru/construction.jpg">건조 12장면</a><a href="Yeolseonru/근거.md">공개 자료</a><a href="Yeolseonru/검증.md">검증</a></div>
  <div class="records"><strong>토스카나</strong><a href="SantAndrea/SantAndrea09.html">걷기 <svg><use href="#diag"/></svg></a><a href="SantAndrea/shots.jpg">여섯 풍경</a><a href="SantAndrea/comparison.jpg">전후 비교</a><a href="SantAndrea/README.md">출처와 검증</a></div>
+ <div class="records"><strong>상해</strong><a href="../Shanghai/shanghai2.html#gate">금수강남 1기</a><a href="../Shanghai/shanghai2.html#jingan">중국어 원음과 번역</a><a href="../Shanghai/index.html#story">이야기 여행</a><a href="../Shanghai/index.html#1931">1931년 저녁</a><a href="../Shanghai/index.html#home">동네 지도와 출처</a></div>
  <div class="records"><strong>삽화와 상상도</strong><a href="Plates/제작기록.md">그림 제작 과정 <svg><use href="#diag"/></svg></a><a href="Art/evening.png">보성의 등불</a><a href="Plates/InlandSea.png">섬과 산</a></div>
  </div>
 </section>
@@ -101,7 +141,8 @@ const by=id=>document.getElementById(id);
 const entries=[
  ['Namhae/Namhae09.html','남해의 두 배','NAMHAE　/　KOREA','거북선의 등 너머로 판옥선의 돛이 보입니다.','수면 가까이 내려가 노 끝에서 번지는 물결을 살펴보세요.','배 둘러보기','ships'],
  ['Yeolseonru/Yeolseonru.html','열선루의 저녁','BOSEONG　/　GWANGJU','등불 곁에 앉은 이순신 장군에게 말을 건네세요.','배 짓는 이야기를 듣고 광주 법원 앞으로 초대해 보세요.','대화 시작','ships'],
- ['SantAndrea/SantAndrea09.html','산탄드레아','TOSCANA　/　ITALIA','방랑자의 뒷모습을 따라 길을 건넙니다.','주막 앞에는 식당 주인이 손님을 기다리고 있습니다.','골목 걷기','village']
+ ['SantAndrea/SantAndrea09.html','산탄드레아','TOSCANA　/　ITALIA','방랑자의 뒷모습을 따라 길을 건넙니다.','주막 앞에는 식당 주인이 손님을 기다리고 있습니다.','골목 걷기','village'],
+ ['../Shanghai/shanghai2.html#mart','상해 한인촌','SHANGHAI　/　CHINA','진후이난루의 천사마트 앞에서 만나요.','금수강남 1기 정문을 지나 홍췐루까지 걸어 봐요.','액자 산책','shanghai']
 ];
 const captions=["WEBVTT\n\n00:00:00.360 --> 00:00:04.730\n스코페티 길을 따라 산탄드레아 마을로 들어선다.\n\n00:00:05.360 --> 00:00:09.730\n길 한쪽의 돌집은 마키아벨리가 머문 알베르가초다.\n\n00:00:10.360 --> 00:00:14.730\n짙은 녹색 외투를 입은 방랑자가 앞서 있다.\n\n00:00:15.360 --> 00:00:19.730\n길 건너 주막 문 앞에 식당 주인이 서 있다.\n\n00:00:20.360 --> 00:00:24.730\n이 집과 주막은 지하 통로로도 이어진다고 한다.\n\n00:00:25.360 --> 00:00:29.730\n지붕 사이로 멀어지는 골목을 돌아본다.\n","WEBVTT\n\n00:00:00.000 --> 00:00:04.000\n나란히 선 두 척, 갑판 위가 어떻게 다를까요?\n\n00:00:04.000 --> 00:00:09.000\n가운데는 평평하게, 양끝은 조금 휘어 오르게 짭니다.\n\n00:00:09.000 --> 00:00:14.000\n옆널을 쌓고 앞뒤를 막아 배의 몸통을 만듭니다.\n\n00:00:14.000 --> 00:00:19.000\n가로로 멍에를 걸고 양쪽 끝에 기둥을 세웁니다.\n\n00:00:19.000 --> 00:00:24.000\n아래에서 노를 젓고 위 갑판에서 싸울 수 있습니다.\n\n00:00:24.000 --> 00:00:29.000\n가운데 누각은 지휘하는 자리입니다.\n\n00:00:29.000 --> 00:00:32.000\n노를 잡는 자리와 포를 살펴보세요.\n\n00:00:32.000 --> 00:00:36.000\n거북선에는 널을 올려 등을 덮습니다.\n\n00:00:36.000 --> 00:00:39.000\n십자로 길을 남기고 송곳을 꽂습니다.\n\n00:00:39.000 --> 00:00:44.000\n용머리의 입에 포구를 냈다고 실록은 전합니다.\n\n00:00:44.000 --> 00:00:49.000\n거북선의 층수와 철판 사용은 아직 의견이 갈립니다.\n"];
 const films={
@@ -116,10 +157,10 @@ function choose(i){
  document.querySelectorAll('.selection [data-id]').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.id===i)));
  document.querySelectorAll('.back img').forEach((x,j)=>x.hidden=j!==i);
  by('title').textContent=title;by('place').textContent=place;by('lead').replaceChildren(first+' ',document.createElement('br'),next);
- by('visit').href=path;by('visit').querySelector('span').textContent=label;
- by('clip').querySelector('small').textContent=film==='village'?'00:30':'00:49';by('clip').querySelector('span').textContent=i===1?'배 짓는 영상':'영상 보기';
+ by('visit').href=path;by('meetShanghai').hidden=i!==3;by('visit').querySelector('span').textContent=label;
+ by('clip').querySelector('small').textContent=film==='shanghai'?'02:15':film==='village'?'00:30':'00:49';by('clip').querySelector('span').textContent=film==='shanghai'?'옛 필름':i===1?'배 짓는 영상':'영상 보기';
 }
-document.querySelectorAll('[data-id]').forEach(el=>{el.onclick=()=>choose(+el.dataset.id);el.onkeydown=e=>{let dx=e.code==='ArrowRight'?1:e.code==='ArrowLeft'?-1:0;if(dx){e.preventDefault();const i=(selected+3+dx)%3;choose(i);document.querySelector('[data-id="'+i+'"]').focus()}}});
+document.querySelectorAll('[data-id]').forEach(el=>{el.onclick=()=>choose(+el.dataset.id);el.onkeydown=e=>{let dx=e.code==='ArrowRight'?1:e.code==='ArrowLeft'?-1:0;if(dx){e.preventDefault();const i=(selected+entries.length+dx)%entries.length;choose(i);document.querySelector('[data-id="'+i+'"]').focus()}}});
 function setModal(caption,node){
  opener=document.activeElement;by('caption').textContent=caption;bar.replaceChildren();by('issue').hidden=true;
  video.hidden=node!==video;picture.hidden=node!==picture;
@@ -149,9 +190,12 @@ function art(index){
 video.addEventListener('timeupdate',chapterActive);video.addEventListener('error',()=>{if(filmKey&&video.getAttribute('src'))by('issue').hidden=false});
 modal.addEventListener('close',()=>{filmKey='';video.pause();video.replaceChildren();video.removeAttribute('src');video.load();picture.removeAttribute('src');
  if(activeTrack)URL.revokeObjectURL(activeTrack);activeTrack='';if(opener)opener.focus({preventScroll:true})});
-by('clip').onclick=()=>watch(entries[selected][6]);by('exit').onclick=()=>modal.close();
+by('clip').onclick=()=>{
+ if(entries[selected][6]==='shanghai'){location.assign('../Shanghai/shanghai2.html#1937');return}
+ watch(entries[selected][6])
+};by('exit').onclick=()=>modal.close();
 document.querySelectorAll('[data-movie]').forEach(btn=>btn.onclick=()=>watch(btn.dataset.movie));
 document.querySelectorAll('[data-art]').forEach(btn=>btn.onclick=()=>art(+btn.dataset.art));
 modal.addEventListener('click',e=>{if(e.target!==modal)return;const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()});
-choose(0);
+choose(new URLSearchParams(location.search).get("place")==="shanghai"?3:0);
 </script></body></html>
