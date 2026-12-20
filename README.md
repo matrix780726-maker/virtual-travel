@@ -11,8 +11,15 @@
 | [남해의 거북선과 판옥선](https://walks-and-waves.daintydecor128.chatgpt.site/Namhae/Namhae09.html) | 화면을 끌어 시선을 돌리세요. ‘노와 물결’을 누르면 배를 멈추고 파도의 크기를 바꿀 수 있습니다. |
 | [보성 열선루와 광주](https://walks-and-waves.daintydecor128.chatgpt.site/Yeolseonru/Yeolseonru.html) | “거북선 만드는 영상 보여 줘”라고 적어 보세요. “파도 보여 줘”는 해상 장면으로, ‘광주로 초대’는 법원 앞과 월간맥주 지산점으로 이어집니다. |
 | [산탄드레아](https://walks-and-waves.daintydecor128.chatgpt.site/SantAndrea/SantAndrea09.html) | ‘주막까지 걷기’를 눌러 짙은 외투의 동행인과 길을 건너고 식당 주인과 이야기해 보세요. |
+| [상해 한인촌](https://walks-and-waves.daintydecor128.chatgpt.site/?place=shanghai) | [천사마트에서 김치 사는 날](https://walks-and-waves.daintydecor128.chatgpt.site/Shanghai/shanghai2.html?start=watch0#watch0) · [금수강남 1기](https://walks-and-waves.daintydecor128.chatgpt.site/Shanghai/shanghai2.html?start=gate#gate) · [이야기 여행](https://walks-and-waves.daintydecor128.chatgpt.site/Shanghai/index.html#story) |
 
 [두 배의 건조 영상](offline/Yeolseonru/vessels-1080p.mp4) · [토스카나 산책 영상](offline/SantAndrea/SantAndrea09_UE59.mp4) · [산책 장면 비교](offline/SantAndrea/comparison.jpg) · [물결 비교](offline/Namhae/sea-states.jpg)
+
+## 상해의 두 가지 여행
+
+[액자 산책](https://walks-and-waves.daintydecor128.chatgpt.site/Shanghai/shanghai2.html)에서 자동 산책을 누르면 1004마트, 금수강남 1기, 홍췐루, 옛 상하이와 와이탄으로 이어집니다. 상영관의 장보기 영상은 영어 대사를 한국어로 옮겨 아래에 보여 줍니다. 한국어가 두 번 보이면 자막 버튼으로 원본을 고르세요.
+
+[이야기 여행](https://walks-and-waves.daintydecor128.chatgpt.site/Shanghai/index.html#story)에서는 2008년 한인촌, 1993년 황허루, 1931년 안창호와 루쉰의 저녁을 체험합니다. 인물의 대화와 만남은 창작입니다. [상해 사용법](Shanghai/README.md) · [자료 출처와 이용 조건](Shanghai/CREDITS.md)
 
 ## 역사와 상상
 
@@ -26,4 +33,4 @@
 - 인터넷 없이 사용하려면 폴더 구조를 유지하고 [offline/index.html](offline/index.html)을 Chrome으로 엽니다. [단일 파일 안내](offline/README.md)와 [검증 기록](offline/checks.json)도 포함했습니다.
 - [SHA256SUMS.txt](SHA256SUMS.txt)로 보관 파일의 무결성을 검사할 수 있습니다.
 
-이 자료는 기존 여행 v09의 독립 보관본입니다. 개인 사진은 들어 있지 않습니다. 웹판의 접근 제한은 내려받은 사본에 적용되지 않습니다. [이용 조건](guide.html)과 제3자 자료별 권리 표기는 원본에 유지했습니다.
+기존 여행 v09와 상해 여행을 함께 보관했습니다. 개인 사진은 들어 있지 않습니다. 웹판의 접근 제한은 내려받은 사본에 적용되지 않습니다. [이용 조건](guide.html)과 제3자 자료별 권리 표기는 원본에 유지했습니다.
